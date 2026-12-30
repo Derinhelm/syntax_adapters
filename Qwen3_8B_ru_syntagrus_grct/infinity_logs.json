@@ -1,0 +1,23 @@
+[
+  {
+    "epoch": 0.3449662501795203,
+    "grad_norm": Infinity,
+    "learning_rate": 0.0002950213825237761,
+    "loss": 0.0316,
+    "step": 6005
+  },
+  {
+    "epoch": 0.3468045382737326,
+    "grad_norm": Infinity,
+    "learning_rate": 0.00029482351439331076,
+    "loss": 0.0144,
+    "step": 6037
+  },
+  {
+    "epoch": 0.8362487433577481,
+    "grad_norm": Infinity,
+    "learning_rate": 0.00024046084125869661,
+    "loss": 0.0791,
+    "step": 14557
+  }
+]
