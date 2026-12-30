@@ -1,0 +1,8709 @@
+{
+    "metrics_Qwen3-8B-Base_ja_gsd_grct_42_logits_None_0_aggregation": {
+        "uas_llm_f1_mean_correct": 0.953,
+        "uas_llm_f1_mean_all": 0.028,
+        "las_llm_relaxed_f1_mean_correct": 0.942,
+        "las_llm_relaxed_f1_mean_all": 0.028,
+        "las_llm_f1_mean_correct": 0.935,
+        "las_llm_f1_mean_all": 0.028,
+        "GRCT_amount_correct_grct": 16,
+        "GRCT_amount_wrong_grct": 0,
+        "GRCT_none_count": 527
+    },
+    "metrics_Qwen3-8B-Base_ja_gsd_grct_42_logits_None_0_uas_llm_f1": [
+        {
+            "index": 0,
+            "metric": null
+        },
+        {
+            "index": 1,
+            "metric": null
+        },
+        {
+            "index": 2,
+            "metric": null
+        },
+        {
+            "index": 3,
+            "metric": null
+        },
+        {
+            "index": 4,
+            "metric": null
+        },
+        {
+            "index": 5,
+            "metric": null
+        },
+        {
+            "index": 6,
+            "metric": null
+        },
+        {
+            "index": 7,
+            "metric": null
+        },
+        {
+            "index": 8,
+            "metric": null
+        },
+        {
+            "index": 9,
+            "metric": null
+        },
+        {
+            "index": 10,
+            "metric": null
+        },
+        {
+            "index": 11,
+            "metric": null
+        },
+        {
+            "index": 12,
+            "metric": null
+        },
+        {
+            "index": 13,
+            "metric": null
+        },
+        {
+            "index": 14,
+            "metric": null
+        },
+        {
+            "index": 15,
+            "metric": null
+        },
+        {
+            "index": 16,
+            "metric": null
+        },
+        {
+            "index": 17,
+            "metric": null
+        },
+        {
+            "index": 18,
+            "metric": null
+        },
+        {
+            "index": 19,
+            "metric": null
+        },
+        {
+            "index": 20,
+            "metric": null
+        },
+        {
+            "index": 21,
+            "metric": null
+        },
+        {
+            "index": 22,
+            "metric": null
+        },
+        {
+            "index": 23,
+            "metric": null
+        },
+        {
+            "index": 24,
+            "metric": null
+        },
+        {
+            "index": 25,
+            "metric": null
+        },
+        {
+            "index": 26,
+            "metric": null
+        },
+        {
+            "index": 27,
+            "metric": null
+        },
+        {
+            "index": 28,
+            "metric": null
+        },
+        {
+            "index": 29,
+            "metric": null
+        },
+        {
+            "index": 30,
+            "metric": null
+        },
+        {
+            "index": 31,
+            "metric": null
+        },
+        {
+            "index": 32,
+            "metric": null
+        },
+        {
+            "index": 33,
+            "metric": null
+        },
+        {
+            "index": 34,
+            "metric": null
+        },
+        {
+            "index": 35,
+            "metric": null
+        },
+        {
+            "index": 36,
+            "metric": null
+        },
+        {
+            "index": 37,
+            "metric": null
+        },
+        {
+            "index": 38,
+            "metric": null
+        },
+        {
+            "index": 39,
+            "metric": null
+        },
+        {
+            "index": 40,
+            "metric": null
+        },
+        {
+            "index": 41,
+            "metric": null
+        },
+        {
+            "index": 42,
+            "metric": null
+        },
+        {
+            "index": 43,
+            "metric": null
+        },
+        {
+            "index": 44,
+            "metric": 1.0
+        },
+        {
+            "index": 45,
+            "metric": null
+        },
+        {
+            "index": 46,
+            "metric": null
+        },
+        {
+            "index": 47,
+            "metric": null
+        },
+        {
+            "index": 48,
+            "metric": null
+        },
+        {
+            "index": 49,
+            "metric": null
+        },
+        {
+            "index": 50,
+            "metric": null
+        },
+        {
+            "index": 51,
+            "metric": null
+        },
+        {
+            "index": 52,
+            "metric": null
+        },
+        {
+            "index": 53,
+            "metric": null
+        },
+        {
+            "index": 54,
+            "metric": null
+        },
+        {
+            "index": 55,
+            "metric": 1.0
+        },
+        {
+            "index": 56,
+            "metric": null
+        },
+        {
+            "index": 57,
+            "metric": null
+        },
+        {
+            "index": 58,
+            "metric": null
+        },
+        {
+            "index": 59,
+            "metric": null
+        },
+        {
+            "index": 60,
+            "metric": null
+        },
+        {
+            "index": 61,
+            "metric": null
+        },
+        {
+            "index": 62,
+            "metric": null
+        },
+        {
+            "index": 63,
+            "metric": null
+        },
+        {
+            "index": 64,
+            "metric": null
+        },
+        {
+            "index": 65,
+            "metric": null
+        },
+        {
+            "index": 66,
+            "metric": null
+        },
+        {
+            "index": 67,
+            "metric": null
+        },
+        {
+            "index": 68,
+            "metric": 0.8333333333333334
+        },
+        {
+            "index": 69,
+            "metric": null
+        },
+        {
+            "index": 70,
+            "metric": null
+        },
+        {
+            "index": 71,
+            "metric": null
+        },
+        {
+            "index": 72,
+            "metric": null
+        },
+        {
+            "index": 73,
+            "metric": null
+        },
+        {
+            "index": 74,
+            "metric": 1.0
+        },
+        {
+            "index": 75,
+            "metric": null
+        },
+        {
+            "index": 76,
+            "metric": null
+        },
+        {
+            "index": 77,
+            "metric": null
+        },
+        {
+            "index": 78,
+            "metric": null
+        },
+        {
+            "index": 79,
+            "metric": null
+        },
+        {
+            "index": 80,
+            "metric": null
+        },
+        {
+            "index": 81,
+            "metric": null
+        },
+        {
+            "index": 82,
+            "metric": null
+        },
+        {
+            "index": 83,
+            "metric": null
+        },
+        {
+            "index": 84,
+            "metric": null
+        },
+        {
+            "index": 85,
+            "metric": null
+        },
+        {
+            "index": 86,
+            "metric": null
+        },
+        {
+            "index": 87,
+            "metric": null
+        },
+        {
+            "index": 88,
+            "metric": null
+        },
+        {
+            "index": 89,
+            "metric": null
+        },
+        {
+            "index": 90,
+            "metric": null
+        },
+        {
+            "index": 91,
+            "metric": 0.6923076923076923
+        },
+        {
+            "index": 92,
+            "metric": null
+        },
+        {
+            "index": 93,
+            "metric": null
+        },
+        {
+            "index": 94,
+            "metric": null
+        },
+        {
+            "index": 95,
+            "metric": null
+        },
+        {
+            "index": 96,
+            "metric": null
+        },
+        {
+            "index": 97,
+            "metric": null
+        },
+        {
+            "index": 98,
+            "metric": null
+        },
+        {
+            "index": 99,
+            "metric": null
+        },
+        {
+            "index": 100,
+            "metric": null
+        },
+        {
+            "index": 101,
+            "metric": null
+        },
+        {
+            "index": 102,
+            "metric": null
+        },
+        {
+            "index": 103,
+            "metric": null
+        },
+        {
+            "index": 104,
+            "metric": null
+        },
+        {
+            "index": 105,
+            "metric": null
+        },
+        {
+            "index": 106,
+            "metric": null
+        },
+        {
+            "index": 107,
+            "metric": null
+        },
+        {
+            "index": 108,
+            "metric": null
+        },
+        {
+            "index": 109,
+            "metric": null
+        },
+        {
+            "index": 110,
+            "metric": null
+        },
+        {
+            "index": 111,
+            "metric": null
+        },
+        {
+            "index": 112,
+            "metric": null
+        },
+        {
+            "index": 113,
+            "metric": null
+        },
+        {
+            "index": 114,
+            "metric": null
+        },
+        {
+            "index": 115,
+            "metric": null
+        },
+        {
+            "index": 116,
+            "metric": null
+        },
+        {
+            "index": 117,
+            "metric": null
+        },
+        {
+            "index": 118,
+            "metric": null
+        },
+        {
+            "index": 119,
+            "metric": null
+        },
+        {
+            "index": 120,
+            "metric": null
+        },
+        {
+            "index": 121,
+            "metric": null
+        },
+        {
+            "index": 122,
+            "metric": null
+        },
+        {
+            "index": 123,
+            "metric": null
+        },
+        {
+            "index": 124,
+            "metric": null
+        },
+        {
+            "index": 125,
+            "metric": null
+        },
+        {
+            "index": 126,
+            "metric": 0.9047619047619048
+        },
+        {
+            "index": 127,
+            "metric": null
+        },
+        {
+            "index": 128,
+            "metric": null
+        },
+        {
+            "index": 129,
+            "metric": null
+        },
+        {
+            "index": 130,
+            "metric": null
+        },
+        {
+            "index": 131,
+            "metric": null
+        },
+        {
+            "index": 132,
+            "metric": null
+        },
+        {
+            "index": 133,
+            "metric": null
+        },
+        {
+            "index": 134,
+            "metric": null
+        },
+        {
+            "index": 135,
+            "metric": null
+        },
+        {
+            "index": 136,
+            "metric": null
+        },
+        {
+            "index": 137,
+            "metric": null
+        },
+        {
+            "index": 138,
+            "metric": null
+        },
+        {
+            "index": 139,
+            "metric": null
+        },
+        {
+            "index": 140,
+            "metric": null
+        },
+        {
+            "index": 141,
+            "metric": null
+        },
+        {
+            "index": 142,
+            "metric": null
+        },
+        {
+            "index": 143,
+            "metric": 1.0
+        },
+        {
+            "index": 144,
+            "metric": null
+        },
+        {
+            "index": 145,
+            "metric": null
+        },
+        {
+            "index": 146,
+            "metric": null
+        },
+        {
+            "index": 147,
+            "metric": null
+        },
+        {
+            "index": 148,
+            "metric": null
+        },
+        {
+            "index": 149,
+            "metric": null
+        },
+        {
+            "index": 150,
+            "metric": null
+        },
+        {
+            "index": 151,
+            "metric": null
+        },
+        {
+            "index": 152,
+            "metric": null
+        },
+        {
+            "index": 153,
+            "metric": null
+        },
+        {
+            "index": 154,
+            "metric": null
+        },
+        {
+            "index": 155,
+            "metric": null
+        },
+        {
+            "index": 156,
+            "metric": null
+        },
+        {
+            "index": 157,
+            "metric": null
+        },
+        {
+            "index": 158,
+            "metric": null
+        },
+        {
+            "index": 159,
+            "metric": null
+        },
+        {
+            "index": 160,
+            "metric": null
+        },
+        {
+            "index": 161,
+            "metric": null
+        },
+        {
+            "index": 162,
+            "metric": null
+        },
+        {
+            "index": 163,
+            "metric": null
+        },
+        {
+            "index": 164,
+            "metric": null
+        },
+        {
+            "index": 165,
+            "metric": 1.0
+        },
+        {
+            "index": 166,
+            "metric": null
+        },
+        {
+            "index": 167,
+            "metric": null
+        },
+        {
+            "index": 168,
+            "metric": null
+        },
+        {
+            "index": 169,
+            "metric": null
+        },
+        {
+            "index": 170,
+            "metric": null
+        },
+        {
+            "index": 171,
+            "metric": null
+        },
+        {
+            "index": 172,
+            "metric": null
+        },
+        {
+            "index": 173,
+            "metric": null
+        },
+        {
+            "index": 174,
+            "metric": null
+        },
+        {
+            "index": 175,
+            "metric": null
+        },
+        {
+            "index": 176,
+            "metric": 1.0
+        },
+        {
+            "index": 177,
+            "metric": null
+        },
+        {
+            "index": 178,
+            "metric": null
+        },
+        {
+            "index": 179,
+            "metric": null
+        },
+        {
+            "index": 180,
+            "metric": null
+        },
+        {
+            "index": 181,
+            "metric": null
+        },
+        {
+            "index": 182,
+            "metric": null
+        },
+        {
+            "index": 183,
+            "metric": null
+        },
+        {
+            "index": 184,
+            "metric": null
+        },
+        {
+            "index": 185,
+            "metric": null
+        },
+        {
+            "index": 186,
+            "metric": null
+        },
+        {
+            "index": 187,
+            "metric": null
+        },
+        {
+            "index": 188,
+            "metric": null
+        },
+        {
+            "index": 189,
+            "metric": null
+        },
+        {
+            "index": 190,
+            "metric": null
+        },
+        {
+            "index": 191,
+            "metric": null
+        },
+        {
+            "index": 192,
+            "metric": null
+        },
+        {
+            "index": 193,
+            "metric": null
+        },
+        {
+            "index": 194,
+            "metric": null
+        },
+        {
+            "index": 195,
+            "metric": null
+        },
+        {
+            "index": 196,
+            "metric": null
+        },
+        {
+            "index": 197,
+            "metric": null
+        },
+        {
+            "index": 198,
+            "metric": null
+        },
+        {
+            "index": 199,
+            "metric": null
+        },
+        {
+            "index": 200,
+            "metric": null
+        },
+        {
+            "index": 201,
+            "metric": null
+        },
+        {
+            "index": 202,
+            "metric": null
+        },
+        {
+            "index": 203,
+            "metric": 1.0
+        },
+        {
+            "index": 204,
+            "metric": null
+        },
+        {
+            "index": 205,
+            "metric": null
+        },
+        {
+            "index": 206,
+            "metric": null
+        },
+        {
+            "index": 207,
+            "metric": null
+        },
+        {
+            "index": 208,
+            "metric": null
+        },
+        {
+            "index": 209,
+            "metric": null
+        },
+        {
+            "index": 210,
+            "metric": null
+        },
+        {
+            "index": 211,
+            "metric": null
+        },
+        {
+            "index": 212,
+            "metric": null
+        },
+        {
+            "index": 213,
+            "metric": null
+        },
+        {
+            "index": 214,
+            "metric": null
+        },
+        {
+            "index": 215,
+            "metric": null
+        },
+        {
+            "index": 216,
+            "metric": null
+        },
+        {
+            "index": 217,
+            "metric": null
+        },
+        {
+            "index": 218,
+            "metric": null
+        },
+        {
+            "index": 219,
+            "metric": null
+        },
+        {
+            "index": 220,
+            "metric": null
+        },
+        {
+            "index": 221,
+            "metric": null
+        },
+        {
+            "index": 222,
+            "metric": null
+        },
+        {
+            "index": 223,
+            "metric": null
+        },
+        {
+            "index": 224,
+            "metric": null
+        },
+        {
+            "index": 225,
+            "metric": null
+        },
+        {
+            "index": 226,
+            "metric": null
+        },
+        {
+            "index": 227,
+            "metric": null
+        },
+        {
+            "index": 228,
+            "metric": null
+        },
+        {
+            "index": 229,
+            "metric": null
+        },
+        {
+            "index": 230,
+            "metric": null
+        },
+        {
+            "index": 231,
+            "metric": null
+        },
+        {
+            "index": 232,
+            "metric": null
+        },
+        {
+            "index": 233,
+            "metric": null
+        },
+        {
+            "index": 234,
+            "metric": null
+        },
+        {
+            "index": 235,
+            "metric": null
+        },
+        {
+            "index": 236,
+            "metric": null
+        },
+        {
+            "index": 237,
+            "metric": null
+        },
+        {
+            "index": 238,
+            "metric": null
+        },
+        {
+            "index": 239,
+            "metric": null
+        },
+        {
+            "index": 240,
+            "metric": null
+        },
+        {
+            "index": 241,
+            "metric": null
+        },
+        {
+            "index": 242,
+            "metric": null
+        },
+        {
+            "index": 243,
+            "metric": null
+        },
+        {
+            "index": 244,
+            "metric": null
+        },
+        {
+            "index": 245,
+            "metric": null
+        },
+        {
+            "index": 246,
+            "metric": null
+        },
+        {
+            "index": 247,
+            "metric": null
+        },
+        {
+            "index": 248,
+            "metric": null
+        },
+        {
+            "index": 249,
+            "metric": null
+        },
+        {
+            "index": 250,
+            "metric": null
+        },
+        {
+            "index": 251,
+            "metric": null
+        },
+        {
+            "index": 252,
+            "metric": null
+        },
+        {
+            "index": 253,
+            "metric": null
+        },
+        {
+            "index": 254,
+            "metric": null
+        },
+        {
+            "index": 255,
+            "metric": null
+        },
+        {
+            "index": 256,
+            "metric": null
+        },
+        {
+            "index": 257,
+            "metric": null
+        },
+        {
+            "index": 258,
+            "metric": null
+        },
+        {
+            "index": 259,
+            "metric": null
+        },
+        {
+            "index": 260,
+            "metric": null
+        },
+        {
+            "index": 261,
+            "metric": null
+        },
+        {
+            "index": 262,
+            "metric": null
+        },
+        {
+            "index": 263,
+            "metric": 0.8888888888888888
+        },
+        {
+            "index": 264,
+            "metric": null
+        },
+        {
+            "index": 265,
+            "metric": null
+        },
+        {
+            "index": 266,
+            "metric": null
+        },
+        {
+            "index": 267,
+            "metric": null
+        },
+        {
+            "index": 268,
+            "metric": null
+        },
+        {
+            "index": 269,
+            "metric": null
+        },
+        {
+            "index": 270,
+            "metric": null
+        },
+        {
+            "index": 271,
+            "metric": null
+        },
+        {
+            "index": 272,
+            "metric": null
+        },
+        {
+            "index": 273,
+            "metric": null
+        },
+        {
+            "index": 274,
+            "metric": null
+        },
+        {
+            "index": 275,
+            "metric": null
+        },
+        {
+            "index": 276,
+            "metric": null
+        },
+        {
+            "index": 277,
+            "metric": null
+        },
+        {
+            "index": 278,
+            "metric": null
+        },
+        {
+            "index": 279,
+            "metric": null
+        },
+        {
+            "index": 280,
+            "metric": null
+        },
+        {
+            "index": 281,
+            "metric": null
+        },
+        {
+            "index": 282,
+            "metric": null
+        },
+        {
+            "index": 283,
+            "metric": null
+        },
+        {
+            "index": 284,
+            "metric": null
+        },
+        {
+            "index": 285,
+            "metric": null
+        },
+        {
+            "index": 286,
+            "metric": null
+        },
+        {
+            "index": 287,
+            "metric": null
+        },
+        {
+            "index": 288,
+            "metric": null
+        },
+        {
+            "index": 289,
+            "metric": null
+        },
+        {
+            "index": 290,
+            "metric": null
+        },
+        {
+            "index": 291,
+            "metric": null
+        },
+        {
+            "index": 292,
+            "metric": null
+        },
+        {
+            "index": 293,
+            "metric": null
+        },
+        {
+            "index": 294,
+            "metric": null
+        },
+        {
+            "index": 295,
+            "metric": null
+        },
+        {
+            "index": 296,
+            "metric": null
+        },
+        {
+            "index": 297,
+            "metric": null
+        },
+        {
+            "index": 298,
+            "metric": null
+        },
+        {
+            "index": 299,
+            "metric": null
+        },
+        {
+            "index": 300,
+            "metric": null
+        },
+        {
+            "index": 301,
+            "metric": null
+        },
+        {
+            "index": 302,
+            "metric": null
+        },
+        {
+            "index": 303,
+            "metric": null
+        },
+        {
+            "index": 304,
+            "metric": null
+        },
+        {
+            "index": 305,
+            "metric": null
+        },
+        {
+            "index": 306,
+            "metric": null
+        },
+        {
+            "index": 307,
+            "metric": null
+        },
+        {
+            "index": 308,
+            "metric": null
+        },
+        {
+            "index": 309,
+            "metric": null
+        },
+        {
+            "index": 310,
+            "metric": null
+        },
+        {
+            "index": 311,
+            "metric": null
+        },
+        {
+            "index": 312,
+            "metric": null
+        },
+        {
+            "index": 313,
+            "metric": null
+        },
+        {
+            "index": 314,
+            "metric": null
+        },
+        {
+            "index": 315,
+            "metric": null
+        },
+        {
+            "index": 316,
+            "metric": null
+        },
+        {
+            "index": 317,
+            "metric": null
+        },
+        {
+            "index": 318,
+            "metric": null
+        },
+        {
+            "index": 319,
+            "metric": null
+        },
+        {
+            "index": 320,
+            "metric": null
+        },
+        {
+            "index": 321,
+            "metric": null
+        },
+        {
+            "index": 322,
+            "metric": null
+        },
+        {
+            "index": 323,
+            "metric": null
+        },
+        {
+            "index": 324,
+            "metric": null
+        },
+        {
+            "index": 325,
+            "metric": null
+        },
+        {
+            "index": 326,
+            "metric": null
+        },
+        {
+            "index": 327,
+            "metric": null
+        },
+        {
+            "index": 328,
+            "metric": null
+        },
+        {
+            "index": 329,
+            "metric": null
+        },
+        {
+            "index": 330,
+            "metric": null
+        },
+        {
+            "index": 331,
+            "metric": null
+        },
+        {
+            "index": 332,
+            "metric": null
+        },
+        {
+            "index": 333,
+            "metric": null
+        },
+        {
+            "index": 334,
+            "metric": null
+        },
+        {
+            "index": 335,
+            "metric": null
+        },
+        {
+            "index": 336,
+            "metric": null
+        },
+        {
+            "index": 337,
+            "metric": null
+        },
+        {
+            "index": 338,
+            "metric": null
+        },
+        {
+            "index": 339,
+            "metric": null
+        },
+        {
+            "index": 340,
+            "metric": 1.0
+        },
+        {
+            "index": 341,
+            "metric": null
+        },
+        {
+            "index": 342,
+            "metric": null
+        },
+        {
+            "index": 343,
+            "metric": null
+        },
+        {
+            "index": 344,
+            "metric": null
+        },
+        {
+            "index": 345,
+            "metric": null
+        },
+        {
+            "index": 346,
+            "metric": null
+        },
+        {
+            "index": 347,
+            "metric": null
+        },
+        {
+            "index": 348,
+            "metric": null
+        },
+        {
+            "index": 349,
+            "metric": null
+        },
+        {
+            "index": 350,
+            "metric": null
+        },
+        {
+            "index": 351,
+            "metric": null
+        },
+        {
+            "index": 352,
+            "metric": null
+        },
+        {
+            "index": 353,
+            "metric": null
+        },
+        {
+            "index": 354,
+            "metric": null
+        },
+        {
+            "index": 355,
+            "metric": 1.0
+        },
+        {
+            "index": 356,
+            "metric": null
+        },
+        {
+            "index": 357,
+            "metric": null
+        },
+        {
+            "index": 358,
+            "metric": null
+        },
+        {
+            "index": 359,
+            "metric": null
+        },
+        {
+            "index": 360,
+            "metric": null
+        },
+        {
+            "index": 361,
+            "metric": null
+        },
+        {
+            "index": 362,
+            "metric": null
+        },
+        {
+            "index": 363,
+            "metric": null
+        },
+        {
+            "index": 364,
+            "metric": null
+        },
+        {
+            "index": 365,
+            "metric": null
+        },
+        {
+            "index": 366,
+            "metric": null
+        },
+        {
+            "index": 367,
+            "metric": null
+        },
+        {
+            "index": 368,
+            "metric": null
+        },
+        {
+            "index": 369,
+            "metric": null
+        },
+        {
+            "index": 370,
+            "metric": null
+        },
+        {
+            "index": 371,
+            "metric": null
+        },
+        {
+            "index": 372,
+            "metric": null
+        },
+        {
+            "index": 373,
+            "metric": null
+        },
+        {
+            "index": 374,
+            "metric": null
+        },
+        {
+            "index": 375,
+            "metric": null
+        },
+        {
+            "index": 376,
+            "metric": null
+        },
+        {
+            "index": 377,
+            "metric": null
+        },
+        {
+            "index": 378,
+            "metric": null
+        },
+        {
+            "index": 379,
+            "metric": null
+        },
+        {
+            "index": 380,
+            "metric": null
+        },
+        {
+            "index": 381,
+            "metric": null
+        },
+        {
+            "index": 382,
+            "metric": null
+        },
+        {
+            "index": 383,
+            "metric": null
+        },
+        {
+            "index": 384,
+            "metric": null
+        },
+        {
+            "index": 385,
+            "metric": null
+        },
+        {
+            "index": 386,
+            "metric": null
+        },
+        {
+            "index": 387,
+            "metric": null
+        },
+        {
+            "index": 388,
+            "metric": null
+        },
+        {
+            "index": 389,
+            "metric": null
+        },
+        {
+            "index": 390,
+            "metric": null
+        },
+        {
+            "index": 391,
+            "metric": null
+        },
+        {
+            "index": 392,
+            "metric": null
+        },
+        {
+            "index": 393,
+            "metric": null
+        },
+        {
+            "index": 394,
+            "metric": null
+        },
+        {
+            "index": 395,
+            "metric": null
+        },
+        {
+            "index": 396,
+            "metric": null
+        },
+        {
+            "index": 397,
+            "metric": null
+        },
+        {
+            "index": 398,
+            "metric": null
+        },
+        {
+            "index": 399,
+            "metric": null
+        },
+        {
+            "index": 400,
+            "metric": null
+        },
+        {
+            "index": 401,
+            "metric": null
+        },
+        {
+            "index": 402,
+            "metric": null
+        },
+        {
+            "index": 403,
+            "metric": null
+        },
+        {
+            "index": 404,
+            "metric": null
+        },
+        {
+            "index": 405,
+            "metric": null
+        },
+        {
+            "index": 406,
+            "metric": null
+        },
+        {
+            "index": 407,
+            "metric": null
+        },
+        {
+            "index": 408,
+            "metric": null
+        },
+        {
+            "index": 409,
+            "metric": null
+        },
+        {
+            "index": 410,
+            "metric": null
+        },
+        {
+            "index": 411,
+            "metric": null
+        },
+        {
+            "index": 412,
+            "metric": 0.9285714285714286
+        },
+        {
+            "index": 413,
+            "metric": null
+        },
+        {
+            "index": 414,
+            "metric": null
+        },
+        {
+            "index": 415,
+            "metric": null
+        },
+        {
+            "index": 416,
+            "metric": null
+        },
+        {
+            "index": 417,
+            "metric": null
+        },
+        {
+            "index": 418,
+            "metric": null
+        },
+        {
+            "index": 419,
+            "metric": null
+        },
+        {
+            "index": 420,
+            "metric": null
+        },
+        {
+            "index": 421,
+            "metric": null
+        },
+        {
+            "index": 422,
+            "metric": null
+        },
+        {
+            "index": 423,
+            "metric": null
+        },
+        {
+            "index": 424,
+            "metric": null
+        },
+        {
+            "index": 425,
+            "metric": null
+        },
+        {
+            "index": 426,
+            "metric": null
+        },
+        {
+            "index": 427,
+            "metric": null
+        },
+        {
+            "index": 428,
+            "metric": null
+        },
+        {
+            "index": 429,
+            "metric": null
+        },
+        {
+            "index": 430,
+            "metric": null
+        },
+        {
+            "index": 431,
+            "metric": null
+        },
+        {
+            "index": 432,
+            "metric": null
+        },
+        {
+            "index": 433,
+            "metric": null
+        },
+        {
+            "index": 434,
+            "metric": null
+        },
+        {
+            "index": 435,
+            "metric": null
+        },
+        {
+            "index": 436,
+            "metric": null
+        },
+        {
+            "index": 437,
+            "metric": null
+        },
+        {
+            "index": 438,
+            "metric": null
+        },
+        {
+            "index": 439,
+            "metric": null
+        },
+        {
+            "index": 440,
+            "metric": null
+        },
+        {
+            "index": 441,
+            "metric": null
+        },
+        {
+            "index": 442,
+            "metric": null
+        },
+        {
+            "index": 443,
+            "metric": null
+        },
+        {
+            "index": 444,
+            "metric": null
+        },
+        {
+            "index": 445,
+            "metric": null
+        },
+        {
+            "index": 446,
+            "metric": null
+        },
+        {
+            "index": 447,
+            "metric": null
+        },
+        {
+            "index": 448,
+            "metric": null
+        },
+        {
+            "index": 449,
+            "metric": null
+        },
+        {
+            "index": 450,
+            "metric": null
+        },
+        {
+            "index": 451,
+            "metric": null
+        },
+        {
+            "index": 452,
+            "metric": null
+        },
+        {
+            "index": 453,
+            "metric": null
+        },
+        {
+            "index": 454,
+            "metric": null
+        },
+        {
+            "index": 455,
+            "metric": null
+        },
+        {
+            "index": 456,
+            "metric": null
+        },
+        {
+            "index": 457,
+            "metric": null
+        },
+        {
+            "index": 458,
+            "metric": null
+        },
+        {
+            "index": 459,
+            "metric": null
+        },
+        {
+            "index": 460,
+            "metric": 1.0
+        },
+        {
+            "index": 461,
+            "metric": null
+        },
+        {
+            "index": 462,
+            "metric": null
+        },
+        {
+            "index": 463,
+            "metric": null
+        },
+        {
+            "index": 464,
+            "metric": null
+        },
+        {
+            "index": 465,
+            "metric": null
+        },
+        {
+            "index": 466,
+            "metric": null
+        },
+        {
+            "index": 467,
+            "metric": null
+        },
+        {
+            "index": 468,
+            "metric": null
+        },
+        {
+            "index": 469,
+            "metric": null
+        },
+        {
+            "index": 470,
+            "metric": null
+        },
+        {
+            "index": 471,
+            "metric": null
+        },
+        {
+            "index": 472,
+            "metric": null
+        },
+        {
+            "index": 473,
+            "metric": null
+        },
+        {
+            "index": 474,
+            "metric": null
+        },
+        {
+            "index": 475,
+            "metric": null
+        },
+        {
+            "index": 476,
+            "metric": null
+        },
+        {
+            "index": 477,
+            "metric": null
+        },
+        {
+            "index": 478,
+            "metric": null
+        },
+        {
+            "index": 479,
+            "metric": null
+        },
+        {
+            "index": 480,
+            "metric": null
+        },
+        {
+            "index": 481,
+            "metric": null
+        },
+        {
+            "index": 482,
+            "metric": null
+        },
+        {
+            "index": 483,
+            "metric": null
+        },
+        {
+            "index": 484,
+            "metric": null
+        },
+        {
+            "index": 485,
+            "metric": null
+        },
+        {
+            "index": 486,
+            "metric": null
+        },
+        {
+            "index": 487,
+            "metric": null
+        },
+        {
+            "index": 488,
+            "metric": null
+        },
+        {
+            "index": 489,
+            "metric": null
+        },
+        {
+            "index": 490,
+            "metric": null
+        },
+        {
+            "index": 491,
+            "metric": null
+        },
+        {
+            "index": 492,
+            "metric": null
+        },
+        {
+            "index": 493,
+            "metric": null
+        },
+        {
+            "index": 494,
+            "metric": null
+        },
+        {
+            "index": 495,
+            "metric": null
+        },
+        {
+            "index": 496,
+            "metric": null
+        },
+        {
+            "index": 497,
+            "metric": null
+        },
+        {
+            "index": 498,
+            "metric": null
+        },
+        {
+            "index": 499,
+            "metric": null
+        },
+        {
+            "index": 500,
+            "metric": null
+        },
+        {
+            "index": 501,
+            "metric": null
+        },
+        {
+            "index": 502,
+            "metric": null
+        },
+        {
+            "index": 503,
+            "metric": null
+        },
+        {
+            "index": 504,
+            "metric": null
+        },
+        {
+            "index": 505,
+            "metric": null
+        },
+        {
+            "index": 506,
+            "metric": null
+        },
+        {
+            "index": 507,
+            "metric": null
+        },
+        {
+            "index": 508,
+            "metric": null
+        },
+        {
+            "index": 509,
+            "metric": null
+        },
+        {
+            "index": 510,
+            "metric": null
+        },
+        {
+            "index": 511,
+            "metric": null
+        },
+        {
+            "index": 512,
+            "metric": null
+        },
+        {
+            "index": 513,
+            "metric": null
+        },
+        {
+            "index": 514,
+            "metric": null
+        },
+        {
+            "index": 515,
+            "metric": null
+        },
+        {
+            "index": 516,
+            "metric": null
+        },
+        {
+            "index": 517,
+            "metric": null
+        },
+        {
+            "index": 518,
+            "metric": null
+        },
+        {
+            "index": 519,
+            "metric": null
+        },
+        {
+            "index": 520,
+            "metric": null
+        },
+        {
+            "index": 521,
+            "metric": null
+        },
+        {
+            "index": 522,
+            "metric": null
+        },
+        {
+            "index": 523,
+            "metric": null
+        },
+        {
+            "index": 524,
+            "metric": null
+        },
+        {
+            "index": 525,
+            "metric": null
+        },
+        {
+            "index": 526,
+            "metric": null
+        },
+        {
+            "index": 527,
+            "metric": null
+        },
+        {
+            "index": 528,
+            "metric": null
+        },
+        {
+            "index": 529,
+            "metric": null
+        },
+        {
+            "index": 530,
+            "metric": null
+        },
+        {
+            "index": 531,
+            "metric": null
+        },
+        {
+            "index": 532,
+            "metric": null
+        },
+        {
+            "index": 533,
+            "metric": null
+        },
+        {
+            "index": 534,
+            "metric": 1.0
+        },
+        {
+            "index": 535,
+            "metric": null
+        },
+        {
+            "index": 536,
+            "metric": null
+        },
+        {
+            "index": 537,
+            "metric": null
+        },
+        {
+            "index": 538,
+            "metric": null
+        },
+        {
+            "index": 539,
+            "metric": null
+        },
+        {
+            "index": 540,
+            "metric": null
+        },
+        {
+            "index": 541,
+            "metric": null
+        },
+        {
+            "index": 542,
+            "metric": null
+        }
+    ],
+    "metrics_Qwen3-8B-Base_ja_gsd_grct_42_logits_None_0_las_llm_relaxed_f1": [
+        {
+            "index": 0,
+            "metric": null
+        },
+        {
+            "index": 1,
+            "metric": null
+        },
+        {
+            "index": 2,
+            "metric": null
+        },
+        {
+            "index": 3,
+            "metric": null
+        },
+        {
+            "index": 4,
+            "metric": null
+        },
+        {
+            "index": 5,
+            "metric": null
+        },
+        {
+            "index": 6,
+            "metric": null
+        },
+        {
+            "index": 7,
+            "metric": null
+        },
+        {
+            "index": 8,
+            "metric": null
+        },
+        {
+            "index": 9,
+            "metric": null
+        },
+        {
+            "index": 10,
+            "metric": null
+        },
+        {
+            "index": 11,
+            "metric": null
+        },
+        {
+            "index": 12,
+            "metric": null
+        },
+        {
+            "index": 13,
+            "metric": null
+        },
+        {
+            "index": 14,
+            "metric": null
+        },
+        {
+            "index": 15,
+            "metric": null
+        },
+        {
+            "index": 16,
+            "metric": null
+        },
+        {
+            "index": 17,
+            "metric": null
+        },
+        {
+            "index": 18,
+            "metric": null
+        },
+        {
+            "index": 19,
+            "metric": null
+        },
+        {
+            "index": 20,
+            "metric": null
+        },
+        {
+            "index": 21,
+            "metric": null
+        },
+        {
+            "index": 22,
+            "metric": null
+        },
+        {
+            "index": 23,
+            "metric": null
+        },
+        {
+            "index": 24,
+            "metric": null
+        },
+        {
+            "index": 25,
+            "metric": null
+        },
+        {
+            "index": 26,
+            "metric": null
+        },
+        {
+            "index": 27,
+            "metric": null
+        },
+        {
+            "index": 28,
+            "metric": null
+        },
+        {
+            "index": 29,
+            "metric": null
+        },
+        {
+            "index": 30,
+            "metric": null
+        },
+        {
+            "index": 31,
+            "metric": null
+        },
+        {
+            "index": 32,
+            "metric": null
+        },
+        {
+            "index": 33,
+            "metric": null
+        },
+        {
+            "index": 34,
+            "metric": null
+        },
+        {
+            "index": 35,
+            "metric": null
+        },
+        {
+            "index": 36,
+            "metric": null
+        },
+        {
+            "index": 37,
+            "metric": null
+        },
+        {
+            "index": 38,
+            "metric": null
+        },
+        {
+            "index": 39,
+            "metric": null
+        },
+        {
+            "index": 40,
+            "metric": null
+        },
+        {
+            "index": 41,
+            "metric": null
+        },
+        {
+            "index": 42,
+            "metric": null
+        },
+        {
+            "index": 43,
+            "metric": null
+        },
+        {
+            "index": 44,
+            "metric": 1.0
+        },
+        {
+            "index": 45,
+            "metric": null
+        },
+        {
+            "index": 46,
+            "metric": null
+        },
+        {
+            "index": 47,
+            "metric": null
+        },
+        {
+            "index": 48,
+            "metric": null
+        },
+        {
+            "index": 49,
+            "metric": null
+        },
+        {
+            "index": 50,
+            "metric": null
+        },
+        {
+            "index": 51,
+            "metric": null
+        },
+        {
+            "index": 52,
+            "metric": null
+        },
+        {
+            "index": 53,
+            "metric": null
+        },
+        {
+            "index": 54,
+            "metric": null
+        },
+        {
+            "index": 55,
+            "metric": 1.0
+        },
+        {
+            "index": 56,
+            "metric": null
+        },
+        {
+            "index": 57,
+            "metric": null
+        },
+        {
+            "index": 58,
+            "metric": null
+        },
+        {
+            "index": 59,
+            "metric": null
+        },
+        {
+            "index": 60,
+            "metric": null
+        },
+        {
+            "index": 61,
+            "metric": null
+        },
+        {
+            "index": 62,
+            "metric": null
+        },
+        {
+            "index": 63,
+            "metric": null
+        },
+        {
+            "index": 64,
+            "metric": null
+        },
+        {
+            "index": 65,
+            "metric": null
+        },
+        {
+            "index": 66,
+            "metric": null
+        },
+        {
+            "index": 67,
+            "metric": null
+        },
+        {
+            "index": 68,
+            "metric": 0.8333333333333334
+        },
+        {
+            "index": 69,
+            "metric": null
+        },
+        {
+            "index": 70,
+            "metric": null
+        },
+        {
+            "index": 71,
+            "metric": null
+        },
+        {
+            "index": 72,
+            "metric": null
+        },
+        {
+            "index": 73,
+            "metric": null
+        },
+        {
+            "index": 74,
+            "metric": 1.0
+        },
+        {
+            "index": 75,
+            "metric": null
+        },
+        {
+            "index": 76,
+            "metric": null
+        },
+        {
+            "index": 77,
+            "metric": null
+        },
+        {
+            "index": 78,
+            "metric": null
+        },
+        {
+            "index": 79,
+            "metric": null
+        },
+        {
+            "index": 80,
+            "metric": null
+        },
+        {
+            "index": 81,
+            "metric": null
+        },
+        {
+            "index": 82,
+            "metric": null
+        },
+        {
+            "index": 83,
+            "metric": null
+        },
+        {
+            "index": 84,
+            "metric": null
+        },
+        {
+            "index": 85,
+            "metric": null
+        },
+        {
+            "index": 86,
+            "metric": null
+        },
+        {
+            "index": 87,
+            "metric": null
+        },
+        {
+            "index": 88,
+            "metric": null
+        },
+        {
+            "index": 89,
+            "metric": null
+        },
+        {
+            "index": 90,
+            "metric": null
+        },
+        {
+            "index": 91,
+            "metric": 0.6923076923076923
+        },
+        {
+            "index": 92,
+            "metric": null
+        },
+        {
+            "index": 93,
+            "metric": null
+        },
+        {
+            "index": 94,
+            "metric": null
+        },
+        {
+            "index": 95,
+            "metric": null
+        },
+        {
+            "index": 96,
+            "metric": null
+        },
+        {
+            "index": 97,
+            "metric": null
+        },
+        {
+            "index": 98,
+            "metric": null
+        },
+        {
+            "index": 99,
+            "metric": null
+        },
+        {
+            "index": 100,
+            "metric": null
+        },
+        {
+            "index": 101,
+            "metric": null
+        },
+        {
+            "index": 102,
+            "metric": null
+        },
+        {
+            "index": 103,
+            "metric": null
+        },
+        {
+            "index": 104,
+            "metric": null
+        },
+        {
+            "index": 105,
+            "metric": null
+        },
+        {
+            "index": 106,
+            "metric": null
+        },
+        {
+            "index": 107,
+            "metric": null
+        },
+        {
+            "index": 108,
+            "metric": null
+        },
+        {
+            "index": 109,
+            "metric": null
+        },
+        {
+            "index": 110,
+            "metric": null
+        },
+        {
+            "index": 111,
+            "metric": null
+        },
+        {
+            "index": 112,
+            "metric": null
+        },
+        {
+            "index": 113,
+            "metric": null
+        },
+        {
+            "index": 114,
+            "metric": null
+        },
+        {
+            "index": 115,
+            "metric": null
+        },
+        {
+            "index": 116,
+            "metric": null
+        },
+        {
+            "index": 117,
+            "metric": null
+        },
+        {
+            "index": 118,
+            "metric": null
+        },
+        {
+            "index": 119,
+            "metric": null
+        },
+        {
+            "index": 120,
+            "metric": null
+        },
+        {
+            "index": 121,
+            "metric": null
+        },
+        {
+            "index": 122,
+            "metric": null
+        },
+        {
+            "index": 123,
+            "metric": null
+        },
+        {
+            "index": 124,
+            "metric": null
+        },
+        {
+            "index": 125,
+            "metric": null
+        },
+        {
+            "index": 126,
+            "metric": 0.9047619047619048
+        },
+        {
+            "index": 127,
+            "metric": null
+        },
+        {
+            "index": 128,
+            "metric": null
+        },
+        {
+            "index": 129,
+            "metric": null
+        },
+        {
+            "index": 130,
+            "metric": null
+        },
+        {
+            "index": 131,
+            "metric": null
+        },
+        {
+            "index": 132,
+            "metric": null
+        },
+        {
+            "index": 133,
+            "metric": null
+        },
+        {
+            "index": 134,
+            "metric": null
+        },
+        {
+            "index": 135,
+            "metric": null
+        },
+        {
+            "index": 136,
+            "metric": null
+        },
+        {
+            "index": 137,
+            "metric": null
+        },
+        {
+            "index": 138,
+            "metric": null
+        },
+        {
+            "index": 139,
+            "metric": null
+        },
+        {
+            "index": 140,
+            "metric": null
+        },
+        {
+            "index": 141,
+            "metric": null
+        },
+        {
+            "index": 142,
+            "metric": null
+        },
+        {
+            "index": 143,
+            "metric": 0.9230769230769231
+        },
+        {
+            "index": 144,
+            "metric": null
+        },
+        {
+            "index": 145,
+            "metric": null
+        },
+        {
+            "index": 146,
+            "metric": null
+        },
+        {
+            "index": 147,
+            "metric": null
+        },
+        {
+            "index": 148,
+            "metric": null
+        },
+        {
+            "index": 149,
+            "metric": null
+        },
+        {
+            "index": 150,
+            "metric": null
+        },
+        {
+            "index": 151,
+            "metric": null
+        },
+        {
+            "index": 152,
+            "metric": null
+        },
+        {
+            "index": 153,
+            "metric": null
+        },
+        {
+            "index": 154,
+            "metric": null
+        },
+        {
+            "index": 155,
+            "metric": null
+        },
+        {
+            "index": 156,
+            "metric": null
+        },
+        {
+            "index": 157,
+            "metric": null
+        },
+        {
+            "index": 158,
+            "metric": null
+        },
+        {
+            "index": 159,
+            "metric": null
+        },
+        {
+            "index": 160,
+            "metric": null
+        },
+        {
+            "index": 161,
+            "metric": null
+        },
+        {
+            "index": 162,
+            "metric": null
+        },
+        {
+            "index": 163,
+            "metric": null
+        },
+        {
+            "index": 164,
+            "metric": null
+        },
+        {
+            "index": 165,
+            "metric": 1.0
+        },
+        {
+            "index": 166,
+            "metric": null
+        },
+        {
+            "index": 167,
+            "metric": null
+        },
+        {
+            "index": 168,
+            "metric": null
+        },
+        {
+            "index": 169,
+            "metric": null
+        },
+        {
+            "index": 170,
+            "metric": null
+        },
+        {
+            "index": 171,
+            "metric": null
+        },
+        {
+            "index": 172,
+            "metric": null
+        },
+        {
+            "index": 173,
+            "metric": null
+        },
+        {
+            "index": 174,
+            "metric": null
+        },
+        {
+            "index": 175,
+            "metric": null
+        },
+        {
+            "index": 176,
+            "metric": 1.0
+        },
+        {
+            "index": 177,
+            "metric": null
+        },
+        {
+            "index": 178,
+            "metric": null
+        },
+        {
+            "index": 179,
+            "metric": null
+        },
+        {
+            "index": 180,
+            "metric": null
+        },
+        {
+            "index": 181,
+            "metric": null
+        },
+        {
+            "index": 182,
+            "metric": null
+        },
+        {
+            "index": 183,
+            "metric": null
+        },
+        {
+            "index": 184,
+            "metric": null
+        },
+        {
+            "index": 185,
+            "metric": null
+        },
+        {
+            "index": 186,
+            "metric": null
+        },
+        {
+            "index": 187,
+            "metric": null
+        },
+        {
+            "index": 188,
+            "metric": null
+        },
+        {
+            "index": 189,
+            "metric": null
+        },
+        {
+            "index": 190,
+            "metric": null
+        },
+        {
+            "index": 191,
+            "metric": null
+        },
+        {
+            "index": 192,
+            "metric": null
+        },
+        {
+            "index": 193,
+            "metric": null
+        },
+        {
+            "index": 194,
+            "metric": null
+        },
+        {
+            "index": 195,
+            "metric": null
+        },
+        {
+            "index": 196,
+            "metric": null
+        },
+        {
+            "index": 197,
+            "metric": null
+        },
+        {
+            "index": 198,
+            "metric": null
+        },
+        {
+            "index": 199,
+            "metric": null
+        },
+        {
+            "index": 200,
+            "metric": null
+        },
+        {
+            "index": 201,
+            "metric": null
+        },
+        {
+            "index": 202,
+            "metric": null
+        },
+        {
+            "index": 203,
+            "metric": 1.0
+        },
+        {
+            "index": 204,
+            "metric": null
+        },
+        {
+            "index": 205,
+            "metric": null
+        },
+        {
+            "index": 206,
+            "metric": null
+        },
+        {
+            "index": 207,
+            "metric": null
+        },
+        {
+            "index": 208,
+            "metric": null
+        },
+        {
+            "index": 209,
+            "metric": null
+        },
+        {
+            "index": 210,
+            "metric": null
+        },
+        {
+            "index": 211,
+            "metric": null
+        },
+        {
+            "index": 212,
+            "metric": null
+        },
+        {
+            "index": 213,
+            "metric": null
+        },
+        {
+            "index": 214,
+            "metric": null
+        },
+        {
+            "index": 215,
+            "metric": null
+        },
+        {
+            "index": 216,
+            "metric": null
+        },
+        {
+            "index": 217,
+            "metric": null
+        },
+        {
+            "index": 218,
+            "metric": null
+        },
+        {
+            "index": 219,
+            "metric": null
+        },
+        {
+            "index": 220,
+            "metric": null
+        },
+        {
+            "index": 221,
+            "metric": null
+        },
+        {
+            "index": 222,
+            "metric": null
+        },
+        {
+            "index": 223,
+            "metric": null
+        },
+        {
+            "index": 224,
+            "metric": null
+        },
+        {
+            "index": 225,
+            "metric": null
+        },
+        {
+            "index": 226,
+            "metric": null
+        },
+        {
+            "index": 227,
+            "metric": null
+        },
+        {
+            "index": 228,
+            "metric": null
+        },
+        {
+            "index": 229,
+            "metric": null
+        },
+        {
+            "index": 230,
+            "metric": null
+        },
+        {
+            "index": 231,
+            "metric": null
+        },
+        {
+            "index": 232,
+            "metric": null
+        },
+        {
+            "index": 233,
+            "metric": null
+        },
+        {
+            "index": 234,
+            "metric": null
+        },
+        {
+            "index": 235,
+            "metric": null
+        },
+        {
+            "index": 236,
+            "metric": null
+        },
+        {
+            "index": 237,
+            "metric": null
+        },
+        {
+            "index": 238,
+            "metric": null
+        },
+        {
+            "index": 239,
+            "metric": null
+        },
+        {
+            "index": 240,
+            "metric": null
+        },
+        {
+            "index": 241,
+            "metric": null
+        },
+        {
+            "index": 242,
+            "metric": null
+        },
+        {
+            "index": 243,
+            "metric": null
+        },
+        {
+            "index": 244,
+            "metric": null
+        },
+        {
+            "index": 245,
+            "metric": null
+        },
+        {
+            "index": 246,
+            "metric": null
+        },
+        {
+            "index": 247,
+            "metric": null
+        },
+        {
+            "index": 248,
+            "metric": null
+        },
+        {
+            "index": 249,
+            "metric": null
+        },
+        {
+            "index": 250,
+            "metric": null
+        },
+        {
+            "index": 251,
+            "metric": null
+        },
+        {
+            "index": 252,
+            "metric": null
+        },
+        {
+            "index": 253,
+            "metric": null
+        },
+        {
+            "index": 254,
+            "metric": null
+        },
+        {
+            "index": 255,
+            "metric": null
+        },
+        {
+            "index": 256,
+            "metric": null
+        },
+        {
+            "index": 257,
+            "metric": null
+        },
+        {
+            "index": 258,
+            "metric": null
+        },
+        {
+            "index": 259,
+            "metric": null
+        },
+        {
+            "index": 260,
+            "metric": null
+        },
+        {
+            "index": 261,
+            "metric": null
+        },
+        {
+            "index": 262,
+            "metric": null
+        },
+        {
+            "index": 263,
+            "metric": 0.8333333333333334
+        },
+        {
+            "index": 264,
+            "metric": null
+        },
+        {
+            "index": 265,
+            "metric": null
+        },
+        {
+            "index": 266,
+            "metric": null
+        },
+        {
+            "index": 267,
+            "metric": null
+        },
+        {
+            "index": 268,
+            "metric": null
+        },
+        {
+            "index": 269,
+            "metric": null
+        },
+        {
+            "index": 270,
+            "metric": null
+        },
+        {
+            "index": 271,
+            "metric": null
+        },
+        {
+            "index": 272,
+            "metric": null
+        },
+        {
+            "index": 273,
+            "metric": null
+        },
+        {
+            "index": 274,
+            "metric": null
+        },
+        {
+            "index": 275,
+            "metric": null
+        },
+        {
+            "index": 276,
+            "metric": null
+        },
+        {
+            "index": 277,
+            "metric": null
+        },
+        {
+            "index": 278,
+            "metric": null
+        },
+        {
+            "index": 279,
+            "metric": null
+        },
+        {
+            "index": 280,
+            "metric": null
+        },
+        {
+            "index": 281,
+            "metric": null
+        },
+        {
+            "index": 282,
+            "metric": null
+        },
+        {
+            "index": 283,
+            "metric": null
+        },
+        {
+            "index": 284,
+            "metric": null
+        },
+        {
+            "index": 285,
+            "metric": null
+        },
+        {
+            "index": 286,
+            "metric": null
+        },
+        {
+            "index": 287,
+            "metric": null
+        },
+        {
+            "index": 288,
+            "metric": null
+        },
+        {
+            "index": 289,
+            "metric": null
+        },
+        {
+            "index": 290,
+            "metric": null
+        },
+        {
+            "index": 291,
+            "metric": null
+        },
+        {
+            "index": 292,
+            "metric": null
+        },
+        {
+            "index": 293,
+            "metric": null
+        },
+        {
+            "index": 294,
+            "metric": null
+        },
+        {
+            "index": 295,
+            "metric": null
+        },
+        {
+            "index": 296,
+            "metric": null
+        },
+        {
+            "index": 297,
+            "metric": null
+        },
+        {
+            "index": 298,
+            "metric": null
+        },
+        {
+            "index": 299,
+            "metric": null
+        },
+        {
+            "index": 300,
+            "metric": null
+        },
+        {
+            "index": 301,
+            "metric": null
+        },
+        {
+            "index": 302,
+            "metric": null
+        },
+        {
+            "index": 303,
+            "metric": null
+        },
+        {
+            "index": 304,
+            "metric": null
+        },
+        {
+            "index": 305,
+            "metric": null
+        },
+        {
+            "index": 306,
+            "metric": null
+        },
+        {
+            "index": 307,
+            "metric": null
+        },
+        {
+            "index": 308,
+            "metric": null
+        },
+        {
+            "index": 309,
+            "metric": null
+        },
+        {
+            "index": 310,
+            "metric": null
+        },
+        {
+            "index": 311,
+            "metric": null
+        },
+        {
+            "index": 312,
+            "metric": null
+        },
+        {
+            "index": 313,
+            "metric": null
+        },
+        {
+            "index": 314,
+            "metric": null
+        },
+        {
+            "index": 315,
+            "metric": null
+        },
+        {
+            "index": 316,
+            "metric": null
+        },
+        {
+            "index": 317,
+            "metric": null
+        },
+        {
+            "index": 318,
+            "metric": null
+        },
+        {
+            "index": 319,
+            "metric": null
+        },
+        {
+            "index": 320,
+            "metric": null
+        },
+        {
+            "index": 321,
+            "metric": null
+        },
+        {
+            "index": 322,
+            "metric": null
+        },
+        {
+            "index": 323,
+            "metric": null
+        },
+        {
+            "index": 324,
+            "metric": null
+        },
+        {
+            "index": 325,
+            "metric": null
+        },
+        {
+            "index": 326,
+            "metric": null
+        },
+        {
+            "index": 327,
+            "metric": null
+        },
+        {
+            "index": 328,
+            "metric": null
+        },
+        {
+            "index": 329,
+            "metric": null
+        },
+        {
+            "index": 330,
+            "metric": null
+        },
+        {
+            "index": 331,
+            "metric": null
+        },
+        {
+            "index": 332,
+            "metric": null
+        },
+        {
+            "index": 333,
+            "metric": null
+        },
+        {
+            "index": 334,
+            "metric": null
+        },
+        {
+            "index": 335,
+            "metric": null
+        },
+        {
+            "index": 336,
+            "metric": null
+        },
+        {
+            "index": 337,
+            "metric": null
+        },
+        {
+            "index": 338,
+            "metric": null
+        },
+        {
+            "index": 339,
+            "metric": null
+        },
+        {
+            "index": 340,
+            "metric": 1.0
+        },
+        {
+            "index": 341,
+            "metric": null
+        },
+        {
+            "index": 342,
+            "metric": null
+        },
+        {
+            "index": 343,
+            "metric": null
+        },
+        {
+            "index": 344,
+            "metric": null
+        },
+        {
+            "index": 345,
+            "metric": null
+        },
+        {
+            "index": 346,
+            "metric": null
+        },
+        {
+            "index": 347,
+            "metric": null
+        },
+        {
+            "index": 348,
+            "metric": null
+        },
+        {
+            "index": 349,
+            "metric": null
+        },
+        {
+            "index": 350,
+            "metric": null
+        },
+        {
+            "index": 351,
+            "metric": null
+        },
+        {
+            "index": 352,
+            "metric": null
+        },
+        {
+            "index": 353,
+            "metric": null
+        },
+        {
+            "index": 354,
+            "metric": null
+        },
+        {
+            "index": 355,
+            "metric": 0.96
+        },
+        {
+            "index": 356,
+            "metric": null
+        },
+        {
+            "index": 357,
+            "metric": null
+        },
+        {
+            "index": 358,
+            "metric": null
+        },
+        {
+            "index": 359,
+            "metric": null
+        },
+        {
+            "index": 360,
+            "metric": null
+        },
+        {
+            "index": 361,
+            "metric": null
+        },
+        {
+            "index": 362,
+            "metric": null
+        },
+        {
+            "index": 363,
+            "metric": null
+        },
+        {
+            "index": 364,
+            "metric": null
+        },
+        {
+            "index": 365,
+            "metric": null
+        },
+        {
+            "index": 366,
+            "metric": null
+        },
+        {
+            "index": 367,
+            "metric": null
+        },
+        {
+            "index": 368,
+            "metric": null
+        },
+        {
+            "index": 369,
+            "metric": null
+        },
+        {
+            "index": 370,
+            "metric": null
+        },
+        {
+            "index": 371,
+            "metric": null
+        },
+        {
+            "index": 372,
+            "metric": null
+        },
+        {
+            "index": 373,
+            "metric": null
+        },
+        {
+            "index": 374,
+            "metric": null
+        },
+        {
+            "index": 375,
+            "metric": null
+        },
+        {
+            "index": 376,
+            "metric": null
+        },
+        {
+            "index": 377,
+            "metric": null
+        },
+        {
+            "index": 378,
+            "metric": null
+        },
+        {
+            "index": 379,
+            "metric": null
+        },
+        {
+            "index": 380,
+            "metric": null
+        },
+        {
+            "index": 381,
+            "metric": null
+        },
+        {
+            "index": 382,
+            "metric": null
+        },
+        {
+            "index": 383,
+            "metric": null
+        },
+        {
+            "index": 384,
+            "metric": null
+        },
+        {
+            "index": 385,
+            "metric": null
+        },
+        {
+            "index": 386,
+            "metric": null
+        },
+        {
+            "index": 387,
+            "metric": null
+        },
+        {
+            "index": 388,
+            "metric": null
+        },
+        {
+            "index": 389,
+            "metric": null
+        },
+        {
+            "index": 390,
+            "metric": null
+        },
+        {
+            "index": 391,
+            "metric": null
+        },
+        {
+            "index": 392,
+            "metric": null
+        },
+        {
+            "index": 393,
+            "metric": null
+        },
+        {
+            "index": 394,
+            "metric": null
+        },
+        {
+            "index": 395,
+            "metric": null
+        },
+        {
+            "index": 396,
+            "metric": null
+        },
+        {
+            "index": 397,
+            "metric": null
+        },
+        {
+            "index": 398,
+            "metric": null
+        },
+        {
+            "index": 399,
+            "metric": null
+        },
+        {
+            "index": 400,
+            "metric": null
+        },
+        {
+            "index": 401,
+            "metric": null
+        },
+        {
+            "index": 402,
+            "metric": null
+        },
+        {
+            "index": 403,
+            "metric": null
+        },
+        {
+            "index": 404,
+            "metric": null
+        },
+        {
+            "index": 405,
+            "metric": null
+        },
+        {
+            "index": 406,
+            "metric": null
+        },
+        {
+            "index": 407,
+            "metric": null
+        },
+        {
+            "index": 408,
+            "metric": null
+        },
+        {
+            "index": 409,
+            "metric": null
+        },
+        {
+            "index": 410,
+            "metric": null
+        },
+        {
+            "index": 411,
+            "metric": null
+        },
+        {
+            "index": 412,
+            "metric": 0.9285714285714286
+        },
+        {
+            "index": 413,
+            "metric": null
+        },
+        {
+            "index": 414,
+            "metric": null
+        },
+        {
+            "index": 415,
+            "metric": null
+        },
+        {
+            "index": 416,
+            "metric": null
+        },
+        {
+            "index": 417,
+            "metric": null
+        },
+        {
+            "index": 418,
+            "metric": null
+        },
+        {
+            "index": 419,
+            "metric": null
+        },
+        {
+            "index": 420,
+            "metric": null
+        },
+        {
+            "index": 421,
+            "metric": null
+        },
+        {
+            "index": 422,
+            "metric": null
+        },
+        {
+            "index": 423,
+            "metric": null
+        },
+        {
+            "index": 424,
+            "metric": null
+        },
+        {
+            "index": 425,
+            "metric": null
+        },
+        {
+            "index": 426,
+            "metric": null
+        },
+        {
+            "index": 427,
+            "metric": null
+        },
+        {
+            "index": 428,
+            "metric": null
+        },
+        {
+            "index": 429,
+            "metric": null
+        },
+        {
+            "index": 430,
+            "metric": null
+        },
+        {
+            "index": 431,
+            "metric": null
+        },
+        {
+            "index": 432,
+            "metric": null
+        },
+        {
+            "index": 433,
+            "metric": null
+        },
+        {
+            "index": 434,
+            "metric": null
+        },
+        {
+            "index": 435,
+            "metric": null
+        },
+        {
+            "index": 436,
+            "metric": null
+        },
+        {
+            "index": 437,
+            "metric": null
+        },
+        {
+            "index": 438,
+            "metric": null
+        },
+        {
+            "index": 439,
+            "metric": null
+        },
+        {
+            "index": 440,
+            "metric": null
+        },
+        {
+            "index": 441,
+            "metric": null
+        },
+        {
+            "index": 442,
+            "metric": null
+        },
+        {
+            "index": 443,
+            "metric": null
+        },
+        {
+            "index": 444,
+            "metric": null
+        },
+        {
+            "index": 445,
+            "metric": null
+        },
+        {
+            "index": 446,
+            "metric": null
+        },
+        {
+            "index": 447,
+            "metric": null
+        },
+        {
+            "index": 448,
+            "metric": null
+        },
+        {
+            "index": 449,
+            "metric": null
+        },
+        {
+            "index": 450,
+            "metric": null
+        },
+        {
+            "index": 451,
+            "metric": null
+        },
+        {
+            "index": 452,
+            "metric": null
+        },
+        {
+            "index": 453,
+            "metric": null
+        },
+        {
+            "index": 454,
+            "metric": null
+        },
+        {
+            "index": 455,
+            "metric": null
+        },
+        {
+            "index": 456,
+            "metric": null
+        },
+        {
+            "index": 457,
+            "metric": null
+        },
+        {
+            "index": 458,
+            "metric": null
+        },
+        {
+            "index": 459,
+            "metric": null
+        },
+        {
+            "index": 460,
+            "metric": 1.0
+        },
+        {
+            "index": 461,
+            "metric": null
+        },
+        {
+            "index": 462,
+            "metric": null
+        },
+        {
+            "index": 463,
+            "metric": null
+        },
+        {
+            "index": 464,
+            "metric": null
+        },
+        {
+            "index": 465,
+            "metric": null
+        },
+        {
+            "index": 466,
+            "metric": null
+        },
+        {
+            "index": 467,
+            "metric": null
+        },
+        {
+            "index": 468,
+            "metric": null
+        },
+        {
+            "index": 469,
+            "metric": null
+        },
+        {
+            "index": 470,
+            "metric": null
+        },
+        {
+            "index": 471,
+            "metric": null
+        },
+        {
+            "index": 472,
+            "metric": null
+        },
+        {
+            "index": 473,
+            "metric": null
+        },
+        {
+            "index": 474,
+            "metric": null
+        },
+        {
+            "index": 475,
+            "metric": null
+        },
+        {
+            "index": 476,
+            "metric": null
+        },
+        {
+            "index": 477,
+            "metric": null
+        },
+        {
+            "index": 478,
+            "metric": null
+        },
+        {
+            "index": 479,
+            "metric": null
+        },
+        {
+            "index": 480,
+            "metric": null
+        },
+        {
+            "index": 481,
+            "metric": null
+        },
+        {
+            "index": 482,
+            "metric": null
+        },
+        {
+            "index": 483,
+            "metric": null
+        },
+        {
+            "index": 484,
+            "metric": null
+        },
+        {
+            "index": 485,
+            "metric": null
+        },
+        {
+            "index": 486,
+            "metric": null
+        },
+        {
+            "index": 487,
+            "metric": null
+        },
+        {
+            "index": 488,
+            "metric": null
+        },
+        {
+            "index": 489,
+            "metric": null
+        },
+        {
+            "index": 490,
+            "metric": null
+        },
+        {
+            "index": 491,
+            "metric": null
+        },
+        {
+            "index": 492,
+            "metric": null
+        },
+        {
+            "index": 493,
+            "metric": null
+        },
+        {
+            "index": 494,
+            "metric": null
+        },
+        {
+            "index": 495,
+            "metric": null
+        },
+        {
+            "index": 496,
+            "metric": null
+        },
+        {
+            "index": 497,
+            "metric": null
+        },
+        {
+            "index": 498,
+            "metric": null
+        },
+        {
+            "index": 499,
+            "metric": null
+        },
+        {
+            "index": 500,
+            "metric": null
+        },
+        {
+            "index": 501,
+            "metric": null
+        },
+        {
+            "index": 502,
+            "metric": null
+        },
+        {
+            "index": 503,
+            "metric": null
+        },
+        {
+            "index": 504,
+            "metric": null
+        },
+        {
+            "index": 505,
+            "metric": null
+        },
+        {
+            "index": 506,
+            "metric": null
+        },
+        {
+            "index": 507,
+            "metric": null
+        },
+        {
+            "index": 508,
+            "metric": null
+        },
+        {
+            "index": 509,
+            "metric": null
+        },
+        {
+            "index": 510,
+            "metric": null
+        },
+        {
+            "index": 511,
+            "metric": null
+        },
+        {
+            "index": 512,
+            "metric": null
+        },
+        {
+            "index": 513,
+            "metric": null
+        },
+        {
+            "index": 514,
+            "metric": null
+        },
+        {
+            "index": 515,
+            "metric": null
+        },
+        {
+            "index": 516,
+            "metric": null
+        },
+        {
+            "index": 517,
+            "metric": null
+        },
+        {
+            "index": 518,
+            "metric": null
+        },
+        {
+            "index": 519,
+            "metric": null
+        },
+        {
+            "index": 520,
+            "metric": null
+        },
+        {
+            "index": 521,
+            "metric": null
+        },
+        {
+            "index": 522,
+            "metric": null
+        },
+        {
+            "index": 523,
+            "metric": null
+        },
+        {
+            "index": 524,
+            "metric": null
+        },
+        {
+            "index": 525,
+            "metric": null
+        },
+        {
+            "index": 526,
+            "metric": null
+        },
+        {
+            "index": 527,
+            "metric": null
+        },
+        {
+            "index": 528,
+            "metric": null
+        },
+        {
+            "index": 529,
+            "metric": null
+        },
+        {
+            "index": 530,
+            "metric": null
+        },
+        {
+            "index": 531,
+            "metric": null
+        },
+        {
+            "index": 532,
+            "metric": null
+        },
+        {
+            "index": 533,
+            "metric": null
+        },
+        {
+            "index": 534,
+            "metric": 1.0
+        },
+        {
+            "index": 535,
+            "metric": null
+        },
+        {
+            "index": 536,
+            "metric": null
+        },
+        {
+            "index": 537,
+            "metric": null
+        },
+        {
+            "index": 538,
+            "metric": null
+        },
+        {
+            "index": 539,
+            "metric": null
+        },
+        {
+            "index": 540,
+            "metric": null
+        },
+        {
+            "index": 541,
+            "metric": null
+        },
+        {
+            "index": 542,
+            "metric": null
+        }
+    ],
+    "metrics_Qwen3-8B-Base_ja_gsd_grct_42_logits_None_0_las_llm_f1": [
+        {
+            "index": 0,
+            "metric": null
+        },
+        {
+            "index": 1,
+            "metric": null
+        },
+        {
+            "index": 2,
+            "metric": null
+        },
+        {
+            "index": 3,
+            "metric": null
+        },
+        {
+            "index": 4,
+            "metric": null
+        },
+        {
+            "index": 5,
+            "metric": null
+        },
+        {
+            "index": 6,
+            "metric": null
+        },
+        {
+            "index": 7,
+            "metric": null
+        },
+        {
+            "index": 8,
+            "metric": null
+        },
+        {
+            "index": 9,
+            "metric": null
+        },
+        {
+            "index": 10,
+            "metric": null
+        },
+        {
+            "index": 11,
+            "metric": null
+        },
+        {
+            "index": 12,
+            "metric": null
+        },
+        {
+            "index": 13,
+            "metric": null
+        },
+        {
+            "index": 14,
+            "metric": null
+        },
+        {
+            "index": 15,
+            "metric": null
+        },
+        {
+            "index": 16,
+            "metric": null
+        },
+        {
+            "index": 17,
+            "metric": null
+        },
+        {
+            "index": 18,
+            "metric": null
+        },
+        {
+            "index": 19,
+            "metric": null
+        },
+        {
+            "index": 20,
+            "metric": null
+        },
+        {
+            "index": 21,
+            "metric": null
+        },
+        {
+            "index": 22,
+            "metric": null
+        },
+        {
+            "index": 23,
+            "metric": null
+        },
+        {
+            "index": 24,
+            "metric": null
+        },
+        {
+            "index": 25,
+            "metric": null
+        },
+        {
+            "index": 26,
+            "metric": null
+        },
+        {
+            "index": 27,
+            "metric": null
+        },
+        {
+            "index": 28,
+            "metric": null
+        },
+        {
+            "index": 29,
+            "metric": null
+        },
+        {
+            "index": 30,
+            "metric": null
+        },
+        {
+            "index": 31,
+            "metric": null
+        },
+        {
+            "index": 32,
+            "metric": null
+        },
+        {
+            "index": 33,
+            "metric": null
+        },
+        {
+            "index": 34,
+            "metric": null
+        },
+        {
+            "index": 35,
+            "metric": null
+        },
+        {
+            "index": 36,
+            "metric": null
+        },
+        {
+            "index": 37,
+            "metric": null
+        },
+        {
+            "index": 38,
+            "metric": null
+        },
+        {
+            "index": 39,
+            "metric": null
+        },
+        {
+            "index": 40,
+            "metric": null
+        },
+        {
+            "index": 41,
+            "metric": null
+        },
+        {
+            "index": 42,
+            "metric": null
+        },
+        {
+            "index": 43,
+            "metric": null
+        },
+        {
+            "index": 44,
+            "metric": 1.0
+        },
+        {
+            "index": 45,
+            "metric": null
+        },
+        {
+            "index": 46,
+            "metric": null
+        },
+        {
+            "index": 47,
+            "metric": null
+        },
+        {
+            "index": 48,
+            "metric": null
+        },
+        {
+            "index": 49,
+            "metric": null
+        },
+        {
+            "index": 50,
+            "metric": null
+        },
+        {
+            "index": 51,
+            "metric": null
+        },
+        {
+            "index": 52,
+            "metric": null
+        },
+        {
+            "index": 53,
+            "metric": null
+        },
+        {
+            "index": 54,
+            "metric": null
+        },
+        {
+            "index": 55,
+            "metric": 1.0
+        },
+        {
+            "index": 56,
+            "metric": null
+        },
+        {
+            "index": 57,
+            "metric": null
+        },
+        {
+            "index": 58,
+            "metric": null
+        },
+        {
+            "index": 59,
+            "metric": null
+        },
+        {
+            "index": 60,
+            "metric": null
+        },
+        {
+            "index": 61,
+            "metric": null
+        },
+        {
+            "index": 62,
+            "metric": null
+        },
+        {
+            "index": 63,
+            "metric": null
+        },
+        {
+            "index": 64,
+            "metric": null
+        },
+        {
+            "index": 65,
+            "metric": null
+        },
+        {
+            "index": 66,
+            "metric": null
+        },
+        {
+            "index": 67,
+            "metric": null
+        },
+        {
+            "index": 68,
+            "metric": 0.8333333333333334
+        },
+        {
+            "index": 69,
+            "metric": null
+        },
+        {
+            "index": 70,
+            "metric": null
+        },
+        {
+            "index": 71,
+            "metric": null
+        },
+        {
+            "index": 72,
+            "metric": null
+        },
+        {
+            "index": 73,
+            "metric": null
+        },
+        {
+            "index": 74,
+            "metric": 1.0
+        },
+        {
+            "index": 75,
+            "metric": null
+        },
+        {
+            "index": 76,
+            "metric": null
+        },
+        {
+            "index": 77,
+            "metric": null
+        },
+        {
+            "index": 78,
+            "metric": null
+        },
+        {
+            "index": 79,
+            "metric": null
+        },
+        {
+            "index": 80,
+            "metric": null
+        },
+        {
+            "index": 81,
+            "metric": null
+        },
+        {
+            "index": 82,
+            "metric": null
+        },
+        {
+            "index": 83,
+            "metric": null
+        },
+        {
+            "index": 84,
+            "metric": null
+        },
+        {
+            "index": 85,
+            "metric": null
+        },
+        {
+            "index": 86,
+            "metric": null
+        },
+        {
+            "index": 87,
+            "metric": null
+        },
+        {
+            "index": 88,
+            "metric": null
+        },
+        {
+            "index": 89,
+            "metric": null
+        },
+        {
+            "index": 90,
+            "metric": null
+        },
+        {
+            "index": 91,
+            "metric": 0.6923076923076923
+        },
+        {
+            "index": 92,
+            "metric": null
+        },
+        {
+            "index": 93,
+            "metric": null
+        },
+        {
+            "index": 94,
+            "metric": null
+        },
+        {
+            "index": 95,
+            "metric": null
+        },
+        {
+            "index": 96,
+            "metric": null
+        },
+        {
+            "index": 97,
+            "metric": null
+        },
+        {
+            "index": 98,
+            "metric": null
+        },
+        {
+            "index": 99,
+            "metric": null
+        },
+        {
+            "index": 100,
+            "metric": null
+        },
+        {
+            "index": 101,
+            "metric": null
+        },
+        {
+            "index": 102,
+            "metric": null
+        },
+        {
+            "index": 103,
+            "metric": null
+        },
+        {
+            "index": 104,
+            "metric": null
+        },
+        {
+            "index": 105,
+            "metric": null
+        },
+        {
+            "index": 106,
+            "metric": null
+        },
+        {
+            "index": 107,
+            "metric": null
+        },
+        {
+            "index": 108,
+            "metric": null
+        },
+        {
+            "index": 109,
+            "metric": null
+        },
+        {
+            "index": 110,
+            "metric": null
+        },
+        {
+            "index": 111,
+            "metric": null
+        },
+        {
+            "index": 112,
+            "metric": null
+        },
+        {
+            "index": 113,
+            "metric": null
+        },
+        {
+            "index": 114,
+            "metric": null
+        },
+        {
+            "index": 115,
+            "metric": null
+        },
+        {
+            "index": 116,
+            "metric": null
+        },
+        {
+            "index": 117,
+            "metric": null
+        },
+        {
+            "index": 118,
+            "metric": null
+        },
+        {
+            "index": 119,
+            "metric": null
+        },
+        {
+            "index": 120,
+            "metric": null
+        },
+        {
+            "index": 121,
+            "metric": null
+        },
+        {
+            "index": 122,
+            "metric": null
+        },
+        {
+            "index": 123,
+            "metric": null
+        },
+        {
+            "index": 124,
+            "metric": null
+        },
+        {
+            "index": 125,
+            "metric": null
+        },
+        {
+            "index": 126,
+            "metric": 0.9047619047619048
+        },
+        {
+            "index": 127,
+            "metric": null
+        },
+        {
+            "index": 128,
+            "metric": null
+        },
+        {
+            "index": 129,
+            "metric": null
+        },
+        {
+            "index": 130,
+            "metric": null
+        },
+        {
+            "index": 131,
+            "metric": null
+        },
+        {
+            "index": 132,
+            "metric": null
+        },
+        {
+            "index": 133,
+            "metric": null
+        },
+        {
+            "index": 134,
+            "metric": null
+        },
+        {
+            "index": 135,
+            "metric": null
+        },
+        {
+            "index": 136,
+            "metric": null
+        },
+        {
+            "index": 137,
+            "metric": null
+        },
+        {
+            "index": 138,
+            "metric": null
+        },
+        {
+            "index": 139,
+            "metric": null
+        },
+        {
+            "index": 140,
+            "metric": null
+        },
+        {
+            "index": 141,
+            "metric": null
+        },
+        {
+            "index": 142,
+            "metric": null
+        },
+        {
+            "index": 143,
+            "metric": 0.9230769230769231
+        },
+        {
+            "index": 144,
+            "metric": null
+        },
+        {
+            "index": 145,
+            "metric": null
+        },
+        {
+            "index": 146,
+            "metric": null
+        },
+        {
+            "index": 147,
+            "metric": null
+        },
+        {
+            "index": 148,
+            "metric": null
+        },
+        {
+            "index": 149,
+            "metric": null
+        },
+        {
+            "index": 150,
+            "metric": null
+        },
+        {
+            "index": 151,
+            "metric": null
+        },
+        {
+            "index": 152,
+            "metric": null
+        },
+        {
+            "index": 153,
+            "metric": null
+        },
+        {
+            "index": 154,
+            "metric": null
+        },
+        {
+            "index": 155,
+            "metric": null
+        },
+        {
+            "index": 156,
+            "metric": null
+        },
+        {
+            "index": 157,
+            "metric": null
+        },
+        {
+            "index": 158,
+            "metric": null
+        },
+        {
+            "index": 159,
+            "metric": null
+        },
+        {
+            "index": 160,
+            "metric": null
+        },
+        {
+            "index": 161,
+            "metric": null
+        },
+        {
+            "index": 162,
+            "metric": null
+        },
+        {
+            "index": 163,
+            "metric": null
+        },
+        {
+            "index": 164,
+            "metric": null
+        },
+        {
+            "index": 165,
+            "metric": 1.0
+        },
+        {
+            "index": 166,
+            "metric": null
+        },
+        {
+            "index": 167,
+            "metric": null
+        },
+        {
+            "index": 168,
+            "metric": null
+        },
+        {
+            "index": 169,
+            "metric": null
+        },
+        {
+            "index": 170,
+            "metric": null
+        },
+        {
+            "index": 171,
+            "metric": null
+        },
+        {
+            "index": 172,
+            "metric": null
+        },
+        {
+            "index": 173,
+            "metric": null
+        },
+        {
+            "index": 174,
+            "metric": null
+        },
+        {
+            "index": 175,
+            "metric": null
+        },
+        {
+            "index": 176,
+            "metric": 1.0
+        },
+        {
+            "index": 177,
+            "metric": null
+        },
+        {
+            "index": 178,
+            "metric": null
+        },
+        {
+            "index": 179,
+            "metric": null
+        },
+        {
+            "index": 180,
+            "metric": null
+        },
+        {
+            "index": 181,
+            "metric": null
+        },
+        {
+            "index": 182,
+            "metric": null
+        },
+        {
+            "index": 183,
+            "metric": null
+        },
+        {
+            "index": 184,
+            "metric": null
+        },
+        {
+            "index": 185,
+            "metric": null
+        },
+        {
+            "index": 186,
+            "metric": null
+        },
+        {
+            "index": 187,
+            "metric": null
+        },
+        {
+            "index": 188,
+            "metric": null
+        },
+        {
+            "index": 189,
+            "metric": null
+        },
+        {
+            "index": 190,
+            "metric": null
+        },
+        {
+            "index": 191,
+            "metric": null
+        },
+        {
+            "index": 192,
+            "metric": null
+        },
+        {
+            "index": 193,
+            "metric": null
+        },
+        {
+            "index": 194,
+            "metric": null
+        },
+        {
+            "index": 195,
+            "metric": null
+        },
+        {
+            "index": 196,
+            "metric": null
+        },
+        {
+            "index": 197,
+            "metric": null
+        },
+        {
+            "index": 198,
+            "metric": null
+        },
+        {
+            "index": 199,
+            "metric": null
+        },
+        {
+            "index": 200,
+            "metric": null
+        },
+        {
+            "index": 201,
+            "metric": null
+        },
+        {
+            "index": 202,
+            "metric": null
+        },
+        {
+            "index": 203,
+            "metric": 1.0
+        },
+        {
+            "index": 204,
+            "metric": null
+        },
+        {
+            "index": 205,
+            "metric": null
+        },
+        {
+            "index": 206,
+            "metric": null
+        },
+        {
+            "index": 207,
+            "metric": null
+        },
+        {
+            "index": 208,
+            "metric": null
+        },
+        {
+            "index": 209,
+            "metric": null
+        },
+        {
+            "index": 210,
+            "metric": null
+        },
+        {
+            "index": 211,
+            "metric": null
+        },
+        {
+            "index": 212,
+            "metric": null
+        },
+        {
+            "index": 213,
+            "metric": null
+        },
+        {
+            "index": 214,
+            "metric": null
+        },
+        {
+            "index": 215,
+            "metric": null
+        },
+        {
+            "index": 216,
+            "metric": null
+        },
+        {
+            "index": 217,
+            "metric": null
+        },
+        {
+            "index": 218,
+            "metric": null
+        },
+        {
+            "index": 219,
+            "metric": null
+        },
+        {
+            "index": 220,
+            "metric": null
+        },
+        {
+            "index": 221,
+            "metric": null
+        },
+        {
+            "index": 222,
+            "metric": null
+        },
+        {
+            "index": 223,
+            "metric": null
+        },
+        {
+            "index": 224,
+            "metric": null
+        },
+        {
+            "index": 225,
+            "metric": null
+        },
+        {
+            "index": 226,
+            "metric": null
+        },
+        {
+            "index": 227,
+            "metric": null
+        },
+        {
+            "index": 228,
+            "metric": null
+        },
+        {
+            "index": 229,
+            "metric": null
+        },
+        {
+            "index": 230,
+            "metric": null
+        },
+        {
+            "index": 231,
+            "metric": null
+        },
+        {
+            "index": 232,
+            "metric": null
+        },
+        {
+            "index": 233,
+            "metric": null
+        },
+        {
+            "index": 234,
+            "metric": null
+        },
+        {
+            "index": 235,
+            "metric": null
+        },
+        {
+            "index": 236,
+            "metric": null
+        },
+        {
+            "index": 237,
+            "metric": null
+        },
+        {
+            "index": 238,
+            "metric": null
+        },
+        {
+            "index": 239,
+            "metric": null
+        },
+        {
+            "index": 240,
+            "metric": null
+        },
+        {
+            "index": 241,
+            "metric": null
+        },
+        {
+            "index": 242,
+            "metric": null
+        },
+        {
+            "index": 243,
+            "metric": null
+        },
+        {
+            "index": 244,
+            "metric": null
+        },
+        {
+            "index": 245,
+            "metric": null
+        },
+        {
+            "index": 246,
+            "metric": null
+        },
+        {
+            "index": 247,
+            "metric": null
+        },
+        {
+            "index": 248,
+            "metric": null
+        },
+        {
+            "index": 249,
+            "metric": null
+        },
+        {
+            "index": 250,
+            "metric": null
+        },
+        {
+            "index": 251,
+            "metric": null
+        },
+        {
+            "index": 252,
+            "metric": null
+        },
+        {
+            "index": 253,
+            "metric": null
+        },
+        {
+            "index": 254,
+            "metric": null
+        },
+        {
+            "index": 255,
+            "metric": null
+        },
+        {
+            "index": 256,
+            "metric": null
+        },
+        {
+            "index": 257,
+            "metric": null
+        },
+        {
+            "index": 258,
+            "metric": null
+        },
+        {
+            "index": 259,
+            "metric": null
+        },
+        {
+            "index": 260,
+            "metric": null
+        },
+        {
+            "index": 261,
+            "metric": null
+        },
+        {
+            "index": 262,
+            "metric": null
+        },
+        {
+            "index": 263,
+            "metric": 0.8333333333333334
+        },
+        {
+            "index": 264,
+            "metric": null
+        },
+        {
+            "index": 265,
+            "metric": null
+        },
+        {
+            "index": 266,
+            "metric": null
+        },
+        {
+            "index": 267,
+            "metric": null
+        },
+        {
+            "index": 268,
+            "metric": null
+        },
+        {
+            "index": 269,
+            "metric": null
+        },
+        {
+            "index": 270,
+            "metric": null
+        },
+        {
+            "index": 271,
+            "metric": null
+        },
+        {
+            "index": 272,
+            "metric": null
+        },
+        {
+            "index": 273,
+            "metric": null
+        },
+        {
+            "index": 274,
+            "metric": null
+        },
+        {
+            "index": 275,
+            "metric": null
+        },
+        {
+            "index": 276,
+            "metric": null
+        },
+        {
+            "index": 277,
+            "metric": null
+        },
+        {
+            "index": 278,
+            "metric": null
+        },
+        {
+            "index": 279,
+            "metric": null
+        },
+        {
+            "index": 280,
+            "metric": null
+        },
+        {
+            "index": 281,
+            "metric": null
+        },
+        {
+            "index": 282,
+            "metric": null
+        },
+        {
+            "index": 283,
+            "metric": null
+        },
+        {
+            "index": 284,
+            "metric": null
+        },
+        {
+            "index": 285,
+            "metric": null
+        },
+        {
+            "index": 286,
+            "metric": null
+        },
+        {
+            "index": 287,
+            "metric": null
+        },
+        {
+            "index": 288,
+            "metric": null
+        },
+        {
+            "index": 289,
+            "metric": null
+        },
+        {
+            "index": 290,
+            "metric": null
+        },
+        {
+            "index": 291,
+            "metric": null
+        },
+        {
+            "index": 292,
+            "metric": null
+        },
+        {
+            "index": 293,
+            "metric": null
+        },
+        {
+            "index": 294,
+            "metric": null
+        },
+        {
+            "index": 295,
+            "metric": null
+        },
+        {
+            "index": 296,
+            "metric": null
+        },
+        {
+            "index": 297,
+            "metric": null
+        },
+        {
+            "index": 298,
+            "metric": null
+        },
+        {
+            "index": 299,
+            "metric": null
+        },
+        {
+            "index": 300,
+            "metric": null
+        },
+        {
+            "index": 301,
+            "metric": null
+        },
+        {
+            "index": 302,
+            "metric": null
+        },
+        {
+            "index": 303,
+            "metric": null
+        },
+        {
+            "index": 304,
+            "metric": null
+        },
+        {
+            "index": 305,
+            "metric": null
+        },
+        {
+            "index": 306,
+            "metric": null
+        },
+        {
+            "index": 307,
+            "metric": null
+        },
+        {
+            "index": 308,
+            "metric": null
+        },
+        {
+            "index": 309,
+            "metric": null
+        },
+        {
+            "index": 310,
+            "metric": null
+        },
+        {
+            "index": 311,
+            "metric": null
+        },
+        {
+            "index": 312,
+            "metric": null
+        },
+        {
+            "index": 313,
+            "metric": null
+        },
+        {
+            "index": 314,
+            "metric": null
+        },
+        {
+            "index": 315,
+            "metric": null
+        },
+        {
+            "index": 316,
+            "metric": null
+        },
+        {
+            "index": 317,
+            "metric": null
+        },
+        {
+            "index": 318,
+            "metric": null
+        },
+        {
+            "index": 319,
+            "metric": null
+        },
+        {
+            "index": 320,
+            "metric": null
+        },
+        {
+            "index": 321,
+            "metric": null
+        },
+        {
+            "index": 322,
+            "metric": null
+        },
+        {
+            "index": 323,
+            "metric": null
+        },
+        {
+            "index": 324,
+            "metric": null
+        },
+        {
+            "index": 325,
+            "metric": null
+        },
+        {
+            "index": 326,
+            "metric": null
+        },
+        {
+            "index": 327,
+            "metric": null
+        },
+        {
+            "index": 328,
+            "metric": null
+        },
+        {
+            "index": 329,
+            "metric": null
+        },
+        {
+            "index": 330,
+            "metric": null
+        },
+        {
+            "index": 331,
+            "metric": null
+        },
+        {
+            "index": 332,
+            "metric": null
+        },
+        {
+            "index": 333,
+            "metric": null
+        },
+        {
+            "index": 334,
+            "metric": null
+        },
+        {
+            "index": 335,
+            "metric": null
+        },
+        {
+            "index": 336,
+            "metric": null
+        },
+        {
+            "index": 337,
+            "metric": null
+        },
+        {
+            "index": 338,
+            "metric": null
+        },
+        {
+            "index": 339,
+            "metric": null
+        },
+        {
+            "index": 340,
+            "metric": 1.0
+        },
+        {
+            "index": 341,
+            "metric": null
+        },
+        {
+            "index": 342,
+            "metric": null
+        },
+        {
+            "index": 343,
+            "metric": null
+        },
+        {
+            "index": 344,
+            "metric": null
+        },
+        {
+            "index": 345,
+            "metric": null
+        },
+        {
+            "index": 346,
+            "metric": null
+        },
+        {
+            "index": 347,
+            "metric": null
+        },
+        {
+            "index": 348,
+            "metric": null
+        },
+        {
+            "index": 349,
+            "metric": null
+        },
+        {
+            "index": 350,
+            "metric": null
+        },
+        {
+            "index": 351,
+            "metric": null
+        },
+        {
+            "index": 352,
+            "metric": null
+        },
+        {
+            "index": 353,
+            "metric": null
+        },
+        {
+            "index": 354,
+            "metric": null
+        },
+        {
+            "index": 355,
+            "metric": 0.96
+        },
+        {
+            "index": 356,
+            "metric": null
+        },
+        {
+            "index": 357,
+            "metric": null
+        },
+        {
+            "index": 358,
+            "metric": null
+        },
+        {
+            "index": 359,
+            "metric": null
+        },
+        {
+            "index": 360,
+            "metric": null
+        },
+        {
+            "index": 361,
+            "metric": null
+        },
+        {
+            "index": 362,
+            "metric": null
+        },
+        {
+            "index": 363,
+            "metric": null
+        },
+        {
+            "index": 364,
+            "metric": null
+        },
+        {
+            "index": 365,
+            "metric": null
+        },
+        {
+            "index": 366,
+            "metric": null
+        },
+        {
+            "index": 367,
+            "metric": null
+        },
+        {
+            "index": 368,
+            "metric": null
+        },
+        {
+            "index": 369,
+            "metric": null
+        },
+        {
+            "index": 370,
+            "metric": null
+        },
+        {
+            "index": 371,
+            "metric": null
+        },
+        {
+            "index": 372,
+            "metric": null
+        },
+        {
+            "index": 373,
+            "metric": null
+        },
+        {
+            "index": 374,
+            "metric": null
+        },
+        {
+            "index": 375,
+            "metric": null
+        },
+        {
+            "index": 376,
+            "metric": null
+        },
+        {
+            "index": 377,
+            "metric": null
+        },
+        {
+            "index": 378,
+            "metric": null
+        },
+        {
+            "index": 379,
+            "metric": null
+        },
+        {
+            "index": 380,
+            "metric": null
+        },
+        {
+            "index": 381,
+            "metric": null
+        },
+        {
+            "index": 382,
+            "metric": null
+        },
+        {
+            "index": 383,
+            "metric": null
+        },
+        {
+            "index": 384,
+            "metric": null
+        },
+        {
+            "index": 385,
+            "metric": null
+        },
+        {
+            "index": 386,
+            "metric": null
+        },
+        {
+            "index": 387,
+            "metric": null
+        },
+        {
+            "index": 388,
+            "metric": null
+        },
+        {
+            "index": 389,
+            "metric": null
+        },
+        {
+            "index": 390,
+            "metric": null
+        },
+        {
+            "index": 391,
+            "metric": null
+        },
+        {
+            "index": 392,
+            "metric": null
+        },
+        {
+            "index": 393,
+            "metric": null
+        },
+        {
+            "index": 394,
+            "metric": null
+        },
+        {
+            "index": 395,
+            "metric": null
+        },
+        {
+            "index": 396,
+            "metric": null
+        },
+        {
+            "index": 397,
+            "metric": null
+        },
+        {
+            "index": 398,
+            "metric": null
+        },
+        {
+            "index": 399,
+            "metric": null
+        },
+        {
+            "index": 400,
+            "metric": null
+        },
+        {
+            "index": 401,
+            "metric": null
+        },
+        {
+            "index": 402,
+            "metric": null
+        },
+        {
+            "index": 403,
+            "metric": null
+        },
+        {
+            "index": 404,
+            "metric": null
+        },
+        {
+            "index": 405,
+            "metric": null
+        },
+        {
+            "index": 406,
+            "metric": null
+        },
+        {
+            "index": 407,
+            "metric": null
+        },
+        {
+            "index": 408,
+            "metric": null
+        },
+        {
+            "index": 409,
+            "metric": null
+        },
+        {
+            "index": 410,
+            "metric": null
+        },
+        {
+            "index": 411,
+            "metric": null
+        },
+        {
+            "index": 412,
+            "metric": 0.8928571428571429
+        },
+        {
+            "index": 413,
+            "metric": null
+        },
+        {
+            "index": 414,
+            "metric": null
+        },
+        {
+            "index": 415,
+            "metric": null
+        },
+        {
+            "index": 416,
+            "metric": null
+        },
+        {
+            "index": 417,
+            "metric": null
+        },
+        {
+            "index": 418,
+            "metric": null
+        },
+        {
+            "index": 419,
+            "metric": null
+        },
+        {
+            "index": 420,
+            "metric": null
+        },
+        {
+            "index": 421,
+            "metric": null
+        },
+        {
+            "index": 422,
+            "metric": null
+        },
+        {
+            "index": 423,
+            "metric": null
+        },
+        {
+            "index": 424,
+            "metric": null
+        },
+        {
+            "index": 425,
+            "metric": null
+        },
+        {
+            "index": 426,
+            "metric": null
+        },
+        {
+            "index": 427,
+            "metric": null
+        },
+        {
+            "index": 428,
+            "metric": null
+        },
+        {
+            "index": 429,
+            "metric": null
+        },
+        {
+            "index": 430,
+            "metric": null
+        },
+        {
+            "index": 431,
+            "metric": null
+        },
+        {
+            "index": 432,
+            "metric": null
+        },
+        {
+            "index": 433,
+            "metric": null
+        },
+        {
+            "index": 434,
+            "metric": null
+        },
+        {
+            "index": 435,
+            "metric": null
+        },
+        {
+            "index": 436,
+            "metric": null
+        },
+        {
+            "index": 437,
+            "metric": null
+        },
+        {
+            "index": 438,
+            "metric": null
+        },
+        {
+            "index": 439,
+            "metric": null
+        },
+        {
+            "index": 440,
+            "metric": null
+        },
+        {
+            "index": 441,
+            "metric": null
+        },
+        {
+            "index": 442,
+            "metric": null
+        },
+        {
+            "index": 443,
+            "metric": null
+        },
+        {
+            "index": 444,
+            "metric": null
+        },
+        {
+            "index": 445,
+            "metric": null
+        },
+        {
+            "index": 446,
+            "metric": null
+        },
+        {
+            "index": 447,
+            "metric": null
+        },
+        {
+            "index": 448,
+            "metric": null
+        },
+        {
+            "index": 449,
+            "metric": null
+        },
+        {
+            "index": 450,
+            "metric": null
+        },
+        {
+            "index": 451,
+            "metric": null
+        },
+        {
+            "index": 452,
+            "metric": null
+        },
+        {
+            "index": 453,
+            "metric": null
+        },
+        {
+            "index": 454,
+            "metric": null
+        },
+        {
+            "index": 455,
+            "metric": null
+        },
+        {
+            "index": 456,
+            "metric": null
+        },
+        {
+            "index": 457,
+            "metric": null
+        },
+        {
+            "index": 458,
+            "metric": null
+        },
+        {
+            "index": 459,
+            "metric": null
+        },
+        {
+            "index": 460,
+            "metric": 1.0
+        },
+        {
+            "index": 461,
+            "metric": null
+        },
+        {
+            "index": 462,
+            "metric": null
+        },
+        {
+            "index": 463,
+            "metric": null
+        },
+        {
+            "index": 464,
+            "metric": null
+        },
+        {
+            "index": 465,
+            "metric": null
+        },
+        {
+            "index": 466,
+            "metric": null
+        },
+        {
+            "index": 467,
+            "metric": null
+        },
+        {
+            "index": 468,
+            "metric": null
+        },
+        {
+            "index": 469,
+            "metric": null
+        },
+        {
+            "index": 470,
+            "metric": null
+        },
+        {
+            "index": 471,
+            "metric": null
+        },
+        {
+            "index": 472,
+            "metric": null
+        },
+        {
+            "index": 473,
+            "metric": null
+        },
+        {
+            "index": 474,
+            "metric": null
+        },
+        {
+            "index": 475,
+            "metric": null
+        },
+        {
+            "index": 476,
+            "metric": null
+        },
+        {
+            "index": 477,
+            "metric": null
+        },
+        {
+            "index": 478,
+            "metric": null
+        },
+        {
+            "index": 479,
+            "metric": null
+        },
+        {
+            "index": 480,
+            "metric": null
+        },
+        {
+            "index": 481,
+            "metric": null
+        },
+        {
+            "index": 482,
+            "metric": null
+        },
+        {
+            "index": 483,
+            "metric": null
+        },
+        {
+            "index": 484,
+            "metric": null
+        },
+        {
+            "index": 485,
+            "metric": null
+        },
+        {
+            "index": 486,
+            "metric": null
+        },
+        {
+            "index": 487,
+            "metric": null
+        },
+        {
+            "index": 488,
+            "metric": null
+        },
+        {
+            "index": 489,
+            "metric": null
+        },
+        {
+            "index": 490,
+            "metric": null
+        },
+        {
+            "index": 491,
+            "metric": null
+        },
+        {
+            "index": 492,
+            "metric": null
+        },
+        {
+            "index": 493,
+            "metric": null
+        },
+        {
+            "index": 494,
+            "metric": null
+        },
+        {
+            "index": 495,
+            "metric": null
+        },
+        {
+            "index": 496,
+            "metric": null
+        },
+        {
+            "index": 497,
+            "metric": null
+        },
+        {
+            "index": 498,
+            "metric": null
+        },
+        {
+            "index": 499,
+            "metric": null
+        },
+        {
+            "index": 500,
+            "metric": null
+        },
+        {
+            "index": 501,
+            "metric": null
+        },
+        {
+            "index": 502,
+            "metric": null
+        },
+        {
+            "index": 503,
+            "metric": null
+        },
+        {
+            "index": 504,
+            "metric": null
+        },
+        {
+            "index": 505,
+            "metric": null
+        },
+        {
+            "index": 506,
+            "metric": null
+        },
+        {
+            "index": 507,
+            "metric": null
+        },
+        {
+            "index": 508,
+            "metric": null
+        },
+        {
+            "index": 509,
+            "metric": null
+        },
+        {
+            "index": 510,
+            "metric": null
+        },
+        {
+            "index": 511,
+            "metric": null
+        },
+        {
+            "index": 512,
+            "metric": null
+        },
+        {
+            "index": 513,
+            "metric": null
+        },
+        {
+            "index": 514,
+            "metric": null
+        },
+        {
+            "index": 515,
+            "metric": null
+        },
+        {
+            "index": 516,
+            "metric": null
+        },
+        {
+            "index": 517,
+            "metric": null
+        },
+        {
+            "index": 518,
+            "metric": null
+        },
+        {
+            "index": 519,
+            "metric": null
+        },
+        {
+            "index": 520,
+            "metric": null
+        },
+        {
+            "index": 521,
+            "metric": null
+        },
+        {
+            "index": 522,
+            "metric": null
+        },
+        {
+            "index": 523,
+            "metric": null
+        },
+        {
+            "index": 524,
+            "metric": null
+        },
+        {
+            "index": 525,
+            "metric": null
+        },
+        {
+            "index": 526,
+            "metric": null
+        },
+        {
+            "index": 527,
+            "metric": null
+        },
+        {
+            "index": 528,
+            "metric": null
+        },
+        {
+            "index": 529,
+            "metric": null
+        },
+        {
+            "index": 530,
+            "metric": null
+        },
+        {
+            "index": 531,
+            "metric": null
+        },
+        {
+            "index": 532,
+            "metric": null
+        },
+        {
+            "index": 533,
+            "metric": null
+        },
+        {
+            "index": 534,
+            "metric": 0.9230769230769231
+        },
+        {
+            "index": 535,
+            "metric": null
+        },
+        {
+            "index": 536,
+            "metric": null
+        },
+        {
+            "index": 537,
+            "metric": null
+        },
+        {
+            "index": 538,
+            "metric": null
+        },
+        {
+            "index": 539,
+            "metric": null
+        },
+        {
+            "index": 540,
+            "metric": null
+        },
+        {
+            "index": 541,
+            "metric": null
+        },
+        {
+            "index": 542,
+            "metric": null
+        }
+    ],
+    "metrics_Qwen3-8B-Base_ja_gsd_grct_42_logits_None_0_GRCT": [
+        {
+            "index": 0,
+            "metric": null
+        },
+        {
+            "index": 1,
+            "metric": null
+        },
+        {
+            "index": 2,
+            "metric": null
+        },
+        {
+            "index": 3,
+            "metric": null
+        },
+        {
+            "index": 4,
+            "metric": null
+        },
+        {
+            "index": 5,
+            "metric": null
+        },
+        {
+            "index": 6,
+            "metric": null
+        },
+        {
+            "index": 7,
+            "metric": null
+        },
+        {
+            "index": 8,
+            "metric": null
+        },
+        {
+            "index": 9,
+            "metric": null
+        },
+        {
+            "index": 10,
+            "metric": null
+        },
+        {
+            "index": 11,
+            "metric": null
+        },
+        {
+            "index": 12,
+            "metric": null
+        },
+        {
+            "index": 13,
+            "metric": null
+        },
+        {
+            "index": 14,
+            "metric": null
+        },
+        {
+            "index": 15,
+            "metric": null
+        },
+        {
+            "index": 16,
+            "metric": null
+        },
+        {
+            "index": 17,
+            "metric": null
+        },
+        {
+            "index": 18,
+            "metric": null
+        },
+        {
+            "index": 19,
+            "metric": null
+        },
+        {
+            "index": 20,
+            "metric": null
+        },
+        {
+            "index": 21,
+            "metric": null
+        },
+        {
+            "index": 22,
+            "metric": null
+        },
+        {
+            "index": 23,
+            "metric": null
+        },
+        {
+            "index": 24,
+            "metric": null
+        },
+        {
+            "index": 25,
+            "metric": null
+        },
+        {
+            "index": 26,
+            "metric": null
+        },
+        {
+            "index": 27,
+            "metric": null
+        },
+        {
+            "index": 28,
+            "metric": null
+        },
+        {
+            "index": 29,
+            "metric": null
+        },
+        {
+            "index": 30,
+            "metric": null
+        },
+        {
+            "index": 31,
+            "metric": null
+        },
+        {
+            "index": 32,
+            "metric": null
+        },
+        {
+            "index": 33,
+            "metric": null
+        },
+        {
+            "index": 34,
+            "metric": null
+        },
+        {
+            "index": 35,
+            "metric": null
+        },
+        {
+            "index": 36,
+            "metric": null
+        },
+        {
+            "index": 37,
+            "metric": null
+        },
+        {
+            "index": 38,
+            "metric": null
+        },
+        {
+            "index": 39,
+            "metric": null
+        },
+        {
+            "index": 40,
+            "metric": null
+        },
+        {
+            "index": 41,
+            "metric": null
+        },
+        {
+            "index": 42,
+            "metric": null
+        },
+        {
+            "index": 43,
+            "metric": null
+        },
+        {
+            "index": 44,
+            "metric": "Correct GRCT: [root[cc[しかし][punct[,]]][obl[心配][case[に]][case[は]]][及ば][aux[ない]][aux[よう]][aux[です]][punct[。]]]"
+        },
+        {
+            "index": 45,
+            "metric": null
+        },
+        {
+            "index": 46,
+            "metric": null
+        },
+        {
+            "index": 47,
+            "metric": null
+        },
+        {
+            "index": 48,
+            "metric": null
+        },
+        {
+            "index": 49,
+            "metric": null
+        },
+        {
+            "index": 50,
+            "metric": null
+        },
+        {
+            "index": 51,
+            "metric": null
+        },
+        {
+            "index": 52,
+            "metric": null
+        },
+        {
+            "index": 53,
+            "metric": null
+        },
+        {
+            "index": 54,
+            "metric": null
+        },
+        {
+            "index": 55,
+            "metric": "Correct GRCT: [root[advcl[obl[punct[“]][compound[心筋]][梗塞][case[に]]][なっ][aux[た]][mark[が]]][obl[compound[神]][様][case[に]]][obj[命][case[を]]][救っ][mark[て][fixed[いただい]]][aux[た]][punct[”]]]"
+        },
+        {
+            "index": 56,
+            "metric": null
+        },
+        {
+            "index": 57,
+            "metric": null
+        },
+        {
+            "index": 58,
+            "metric": null
+        },
+        {
+            "index": 59,
+            "metric": null
+        },
+        {
+            "index": 60,
+            "metric": null
+        },
+        {
+            "index": 61,
+            "metric": null
+        },
+        {
+            "index": 62,
+            "metric": null
+        },
+        {
+            "index": 63,
+            "metric": null
+        },
+        {
+            "index": 64,
+            "metric": null
+        },
+        {
+            "index": 65,
+            "metric": null
+        },
+        {
+            "index": 66,
+            "metric": null
+        },
+        {
+            "index": 67,
+            "metric": null
+        },
+        {
+            "index": 68,
+            "metric": "Correct GRCT: [root[nsubj[記者][case[は]]][obl[det[その]][acl[勝手][aux[な]]][言い分][case[に][fixed[対し]]][punct[,]]][obl[acl[obl[acl[punct[“]][暑い]][中][punct[,]]][advmod[わざわざ]][来][mark[て][fixed[くれ]]][aux[た]]][警官][case[に]]][失礼][aux[だろう]][punct[!]][punct[”]]]"
+        },
+        {
+            "index": 69,
+            "metric": null
+        },
+        {
+            "index": 70,
+            "metric": null
+        },
+        {
+            "index": 71,
+            "metric": null
+        },
+        {
+            "index": 72,
+            "metric": null
+        },
+        {
+            "index": 73,
+            "metric": null
+        },
+        {
+            "index": 74,
+            "metric": "Correct GRCT: [root[advmod[きっと][punct[,]]][obl[nmod[compound[地上]][天国][case[の]]][中][case[に]]][いる][mark[の][fixed[でしょう]]][punct[。]]]"
+        },
+        {
+            "index": 75,
+            "metric": null
+        },
+        {
+            "index": 76,
+            "metric": null
+        },
+        {
+            "index": 77,
+            "metric": null
+        },
+        {
+            "index": 78,
+            "metric": null
+        },
+        {
+            "index": 79,
+            "metric": null
+        },
+        {
+            "index": 80,
+            "metric": null
+        },
+        {
+            "index": 81,
+            "metric": null
+        },
+        {
+            "index": 82,
+            "metric": null
+        },
+        {
+            "index": 83,
+            "metric": null
+        },
+        {
+            "index": 84,
+            "metric": null
+        },
+        {
+            "index": 85,
+            "metric": null
+        },
+        {
+            "index": 86,
+            "metric": null
+        },
+        {
+            "index": 87,
+            "metric": null
+        },
+        {
+            "index": 88,
+            "metric": null
+        },
+        {
+            "index": 89,
+            "metric": null
+        },
+        {
+            "index": 90,
+            "metric": null
+        },
+        {
+            "index": 91,
+            "metric": "Correct GRCT: [root[cc[です][fixed[から]][punct[,]]][nsubj[nmod[advmod[もろもろ]][compound[客観][mark[的]]][解説][case[や]]][ツッコミ][case[も]]][入り][aux[ます]][punct[。]]]"
+        },
+        {
+            "index": 92,
+            "metric": null
+        },
+        {
+            "index": 93,
+            "metric": null
+        },
+        {
+            "index": 94,
+            "metric": null
+        },
+        {
+            "index": 95,
+            "metric": null
+        },
+        {
+            "index": 96,
+            "metric": null
+        },
+        {
+            "index": 97,
+            "metric": null
+        },
+        {
+            "index": 98,
+            "metric": null
+        },
+        {
+            "index": 99,
+            "metric": null
+        },
+        {
+            "index": 100,
+            "metric": null
+        },
+        {
+            "index": 101,
+            "metric": null
+        },
+        {
+            "index": 102,
+            "metric": null
+        },
+        {
+            "index": 103,
+            "metric": null
+        },
+        {
+            "index": 104,
+            "metric": null
+        },
+        {
+            "index": 105,
+            "metric": null
+        },
+        {
+            "index": 106,
+            "metric": null
+        },
+        {
+            "index": 107,
+            "metric": null
+        },
+        {
+            "index": 108,
+            "metric": null
+        },
+        {
+            "index": 109,
+            "metric": null
+        },
+        {
+            "index": 110,
+            "metric": null
+        },
+        {
+            "index": 111,
+            "metric": null
+        },
+        {
+            "index": 112,
+            "metric": null
+        },
+        {
+            "index": 113,
+            "metric": null
+        },
+        {
+            "index": 114,
+            "metric": null
+        },
+        {
+            "index": 115,
+            "metric": null
+        },
+        {
+            "index": 116,
+            "metric": null
+        },
+        {
+            "index": 117,
+            "metric": null
+        },
+        {
+            "index": 118,
+            "metric": null
+        },
+        {
+            "index": 119,
+            "metric": null
+        },
+        {
+            "index": 120,
+            "metric": null
+        },
+        {
+            "index": 121,
+            "metric": null
+        },
+        {
+            "index": 122,
+            "metric": null
+        },
+        {
+            "index": 123,
+            "metric": null
+        },
+        {
+            "index": 124,
+            "metric": null
+        },
+        {
+            "index": 125,
+            "metric": null
+        },
+        {
+            "index": 126,
+            "metric": "Correct GRCT: [root[cc[そして]][obl[次巻]][obl[nmod[punct[「]][約束][case[の]]][地][case[で]][punct[」]][case[で]][case[は]]][obl[一気][case[に]]][nsubj[時間][case[が]]][obl[compound[20]][compound[年]][後][case[へ]][case[と]]][飛ぶ][punct[。]]]"
+        },
+        {
+            "index": 127,
+            "metric": null
+        },
+        {
+            "index": 128,
+            "metric": null
+        },
+        {
+            "index": 129,
+            "metric": null
+        },
+        {
+            "index": 130,
+            "metric": null
+        },
+        {
+            "index": 131,
+            "metric": null
+        },
+        {
+            "index": 132,
+            "metric": null
+        },
+        {
+            "index": 133,
+            "metric": null
+        },
+        {
+            "index": 134,
+            "metric": null
+        },
+        {
+            "index": 135,
+            "metric": null
+        },
+        {
+            "index": 136,
+            "metric": null
+        },
+        {
+            "index": 137,
+            "metric": null
+        },
+        {
+            "index": 138,
+            "metric": null
+        },
+        {
+            "index": 139,
+            "metric": null
+        },
+        {
+            "index": 140,
+            "metric": null
+        },
+        {
+            "index": 141,
+            "metric": null
+        },
+        {
+            "index": 142,
+            "metric": null
+        },
+        {
+            "index": 143,
+            "metric": "Correct GRCT: [root[advmod[※]][obl[compound[世帯]][ごと][case[に]]][nsubj[nmod[compound[保険]][料][case[の]]][上限][case[が]]][決まっ][mark[て][fixed[いる]]][punct[。]]]"
+        },
+        {
+            "index": 144,
+            "metric": null
+        },
+        {
+            "index": 145,
+            "metric": null
+        },
+        {
+            "index": 146,
+            "metric": null
+        },
+        {
+            "index": 147,
+            "metric": null
+        },
+        {
+            "index": 148,
+            "metric": null
+        },
+        {
+            "index": 149,
+            "metric": null
+        },
+        {
+            "index": 150,
+            "metric": null
+        },
+        {
+            "index": 151,
+            "metric": null
+        },
+        {
+            "index": 152,
+            "metric": null
+        },
+        {
+            "index": 153,
+            "metric": null
+        },
+        {
+            "index": 154,
+            "metric": null
+        },
+        {
+            "index": 155,
+            "metric": null
+        },
+        {
+            "index": 156,
+            "metric": null
+        },
+        {
+            "index": 157,
+            "metric": null
+        },
+        {
+            "index": 158,
+            "metric": null
+        },
+        {
+            "index": 159,
+            "metric": null
+        },
+        {
+            "index": 160,
+            "metric": null
+        },
+        {
+            "index": 161,
+            "metric": null
+        },
+        {
+            "index": 162,
+            "metric": null
+        },
+        {
+            "index": 163,
+            "metric": null
+        },
+        {
+            "index": 164,
+            "metric": null
+        },
+        {
+            "index": 165,
+            "metric": "Correct GRCT: [root[cc[また][punct[、]]][obl[レート][case[に][fixed[より]]]][nsubj[金額][case[が]]][advmod[多少]][左右][aux[さ]][aux[れ]][aux[ます]][punct[。]]]"
+        },
+        {
+            "index": 166,
+            "metric": null
+        },
+        {
+            "index": 167,
+            "metric": null
+        },
+        {
+            "index": 168,
+            "metric": null
+        },
+        {
+            "index": 169,
+            "metric": null
+        },
+        {
+            "index": 170,
+            "metric": null
+        },
+        {
+            "index": 171,
+            "metric": null
+        },
+        {
+            "index": 172,
+            "metric": null
+        },
+        {
+            "index": 173,
+            "metric": null
+        },
+        {
+            "index": 174,
+            "metric": null
+        },
+        {
+            "index": 175,
+            "metric": null
+        },
+        {
+            "index": 176,
+            "metric": "Correct GRCT: [root[cc[あるいは][punct[、]]][acl[advcl[obl[試練][case[に]]][挑もう][case[と]]][し][aux[ない]]][compound[逃避]][癖][cop[だ]][punct[。]]]"
+        },
+        {
+            "index": 177,
+            "metric": null
+        },
+        {
+            "index": 178,
+            "metric": null
+        },
+        {
+            "index": 179,
+            "metric": null
+        },
+        {
+            "index": 180,
+            "metric": null
+        },
+        {
+            "index": 181,
+            "metric": null
+        },
+        {
+            "index": 182,
+            "metric": null
+        },
+        {
+            "index": 183,
+            "metric": null
+        },
+        {
+            "index": 184,
+            "metric": null
+        },
+        {
+            "index": 185,
+            "metric": null
+        },
+        {
+            "index": 186,
+            "metric": null
+        },
+        {
+            "index": 187,
+            "metric": null
+        },
+        {
+            "index": 188,
+            "metric": null
+        },
+        {
+            "index": 189,
+            "metric": null
+        },
+        {
+            "index": 190,
+            "metric": null
+        },
+        {
+            "index": 191,
+            "metric": null
+        },
+        {
+            "index": 192,
+            "metric": null
+        },
+        {
+            "index": 193,
+            "metric": null
+        },
+        {
+            "index": 194,
+            "metric": null
+        },
+        {
+            "index": 195,
+            "metric": null
+        },
+        {
+            "index": 196,
+            "metric": null
+        },
+        {
+            "index": 197,
+            "metric": null
+        },
+        {
+            "index": 198,
+            "metric": null
+        },
+        {
+            "index": 199,
+            "metric": null
+        },
+        {
+            "index": 200,
+            "metric": null
+        },
+        {
+            "index": 201,
+            "metric": null
+        },
+        {
+            "index": 202,
+            "metric": null
+        },
+        {
+            "index": 203,
+            "metric": "Correct GRCT: [root[advcl[nsubj[nmod[nmod[治療][case[や]]][ケア][case[の]]][方][case[も]]][素晴らしく][punct[、]]][nsubj[compound[待合]][室][case[も]]][advcl[advcl[nsubj[ここ][case[が]]][compound[歯]][医者][cop[だ]][case[と]]][忘れ][mark[て][fixed[しまう]]][mark[くらい]]][立派][aux[です]][punct[。]]]"
+        },
+        {
+            "index": 204,
+            "metric": null
+        },
+        {
+            "index": 205,
+            "metric": null
+        },
+        {
+            "index": 206,
+            "metric": null
+        },
+        {
+            "index": 207,
+            "metric": null
+        },
+        {
+            "index": 208,
+            "metric": null
+        },
+        {
+            "index": 209,
+            "metric": null
+        },
+        {
+            "index": 210,
+            "metric": null
+        },
+        {
+            "index": 211,
+            "metric": null
+        },
+        {
+            "index": 212,
+            "metric": null
+        },
+        {
+            "index": 213,
+            "metric": null
+        },
+        {
+            "index": 214,
+            "metric": null
+        },
+        {
+            "index": 215,
+            "metric": null
+        },
+        {
+            "index": 216,
+            "metric": null
+        },
+        {
+            "index": 217,
+            "metric": null
+        },
+        {
+            "index": 218,
+            "metric": null
+        },
+        {
+            "index": 219,
+            "metric": null
+        },
+        {
+            "index": 220,
+            "metric": null
+        },
+        {
+            "index": 221,
+            "metric": null
+        },
+        {
+            "index": 222,
+            "metric": null
+        },
+        {
+            "index": 223,
+            "metric": null
+        },
+        {
+            "index": 224,
+            "metric": null
+        },
+        {
+            "index": 225,
+            "metric": null
+        },
+        {
+            "index": 226,
+            "metric": null
+        },
+        {
+            "index": 227,
+            "metric": null
+        },
+        {
+            "index": 228,
+            "metric": null
+        },
+        {
+            "index": 229,
+            "metric": null
+        },
+        {
+            "index": 230,
+            "metric": null
+        },
+        {
+            "index": 231,
+            "metric": null
+        },
+        {
+            "index": 232,
+            "metric": null
+        },
+        {
+            "index": 233,
+            "metric": null
+        },
+        {
+            "index": 234,
+            "metric": null
+        },
+        {
+            "index": 235,
+            "metric": null
+        },
+        {
+            "index": 236,
+            "metric": null
+        },
+        {
+            "index": 237,
+            "metric": null
+        },
+        {
+            "index": 238,
+            "metric": null
+        },
+        {
+            "index": 239,
+            "metric": null
+        },
+        {
+            "index": 240,
+            "metric": null
+        },
+        {
+            "index": 241,
+            "metric": null
+        },
+        {
+            "index": 242,
+            "metric": null
+        },
+        {
+            "index": 243,
+            "metric": null
+        },
+        {
+            "index": 244,
+            "metric": null
+        },
+        {
+            "index": 245,
+            "metric": null
+        },
+        {
+            "index": 246,
+            "metric": null
+        },
+        {
+            "index": 247,
+            "metric": null
+        },
+        {
+            "index": 248,
+            "metric": null
+        },
+        {
+            "index": 249,
+            "metric": null
+        },
+        {
+            "index": 250,
+            "metric": null
+        },
+        {
+            "index": 251,
+            "metric": null
+        },
+        {
+            "index": 252,
+            "metric": null
+        },
+        {
+            "index": 253,
+            "metric": null
+        },
+        {
+            "index": 254,
+            "metric": null
+        },
+        {
+            "index": 255,
+            "metric": null
+        },
+        {
+            "index": 256,
+            "metric": null
+        },
+        {
+            "index": 257,
+            "metric": null
+        },
+        {
+            "index": 258,
+            "metric": null
+        },
+        {
+            "index": 259,
+            "metric": null
+        },
+        {
+            "index": 260,
+            "metric": null
+        },
+        {
+            "index": 261,
+            "metric": null
+        },
+        {
+            "index": 262,
+            "metric": null
+        },
+        {
+            "index": 263,
+            "metric": "Correct GRCT: [root[advcl[advcl[advcl[nsubj[compound[駐車]][場][case[は]]][advcl[ある][mark[もの][fixed[の]]]][obl[compound[立体]][compound[駐車]][場][case[で]]][obl[出入り][case[に]]][nsubj[時間][case[が]]][かかり][punct[、]]][obl[acl[obl[nmod[obl[nummod[6]][号][case[と]]][nummod[14]][号][case[の]]][compound[交差]][compound[点]][前][case[で]]][nsubj[compound[交通]][量][case[が]]][多く]][cc[かつ]][compound[駅前]][直結][aux[な]]][ため]][obl[常][case[に]]][混雑][aux[し]][mark[て][fixed[おり]]][punct[、]]][advmod[事実]][obl[上]][nsubj[nmod[nmod[地元][case[の]]][compound[人]][以外][case[の]]][アクセス][case[は]]][辛い][aux[です]][punct[。]]]"
+        },
+        {
+            "index": 264,
+            "metric": null
+        },
+        {
+            "index": 265,
+            "metric": null
+        },
+        {
+            "index": 266,
+            "metric": null
+        },
+        {
+            "index": 267,
+            "metric": null
+        },
+        {
+            "index": 268,
+            "metric": null
+        },
+        {
+            "index": 269,
+            "metric": null
+        },
+        {
+            "index": 270,
+            "metric": null
+        },
+        {
+            "index": 271,
+            "metric": null
+        },
+        {
+            "index": 272,
+            "metric": null
+        },
+        {
+            "index": 273,
+            "metric": null
+        },
+        {
+            "index": 274,
+            "metric": null
+        },
+        {
+            "index": 275,
+            "metric": null
+        },
+        {
+            "index": 276,
+            "metric": null
+        },
+        {
+            "index": 277,
+            "metric": null
+        },
+        {
+            "index": 278,
+            "metric": null
+        },
+        {
+            "index": 279,
+            "metric": null
+        },
+        {
+            "index": 280,
+            "metric": null
+        },
+        {
+            "index": 281,
+            "metric": null
+        },
+        {
+            "index": 282,
+            "metric": null
+        },
+        {
+            "index": 283,
+            "metric": null
+        },
+        {
+            "index": 284,
+            "metric": null
+        },
+        {
+            "index": 285,
+            "metric": null
+        },
+        {
+            "index": 286,
+            "metric": null
+        },
+        {
+            "index": 287,
+            "metric": null
+        },
+        {
+            "index": 288,
+            "metric": null
+        },
+        {
+            "index": 289,
+            "metric": null
+        },
+        {
+            "index": 290,
+            "metric": null
+        },
+        {
+            "index": 291,
+            "metric": null
+        },
+        {
+            "index": 292,
+            "metric": null
+        },
+        {
+            "index": 293,
+            "metric": null
+        },
+        {
+            "index": 294,
+            "metric": null
+        },
+        {
+            "index": 295,
+            "metric": null
+        },
+        {
+            "index": 296,
+            "metric": null
+        },
+        {
+            "index": 297,
+            "metric": null
+        },
+        {
+            "index": 298,
+            "metric": null
+        },
+        {
+            "index": 299,
+            "metric": null
+        },
+        {
+            "index": 300,
+            "metric": null
+        },
+        {
+            "index": 301,
+            "metric": null
+        },
+        {
+            "index": 302,
+            "metric": null
+        },
+        {
+            "index": 303,
+            "metric": null
+        },
+        {
+            "index": 304,
+            "metric": null
+        },
+        {
+            "index": 305,
+            "metric": null
+        },
+        {
+            "index": 306,
+            "metric": null
+        },
+        {
+            "index": 307,
+            "metric": null
+        },
+        {
+            "index": 308,
+            "metric": null
+        },
+        {
+            "index": 309,
+            "metric": null
+        },
+        {
+            "index": 310,
+            "metric": null
+        },
+        {
+            "index": 311,
+            "metric": null
+        },
+        {
+            "index": 312,
+            "metric": null
+        },
+        {
+            "index": 313,
+            "metric": null
+        },
+        {
+            "index": 314,
+            "metric": null
+        },
+        {
+            "index": 315,
+            "metric": null
+        },
+        {
+            "index": 316,
+            "metric": null
+        },
+        {
+            "index": 317,
+            "metric": null
+        },
+        {
+            "index": 318,
+            "metric": null
+        },
+        {
+            "index": 319,
+            "metric": null
+        },
+        {
+            "index": 320,
+            "metric": null
+        },
+        {
+            "index": 321,
+            "metric": null
+        },
+        {
+            "index": 322,
+            "metric": null
+        },
+        {
+            "index": 323,
+            "metric": null
+        },
+        {
+            "index": 324,
+            "metric": null
+        },
+        {
+            "index": 325,
+            "metric": null
+        },
+        {
+            "index": 326,
+            "metric": null
+        },
+        {
+            "index": 327,
+            "metric": null
+        },
+        {
+            "index": 328,
+            "metric": null
+        },
+        {
+            "index": 329,
+            "metric": null
+        },
+        {
+            "index": 330,
+            "metric": null
+        },
+        {
+            "index": 331,
+            "metric": null
+        },
+        {
+            "index": 332,
+            "metric": null
+        },
+        {
+            "index": 333,
+            "metric": null
+        },
+        {
+            "index": 334,
+            "metric": null
+        },
+        {
+            "index": 335,
+            "metric": null
+        },
+        {
+            "index": 336,
+            "metric": null
+        },
+        {
+            "index": 337,
+            "metric": null
+        },
+        {
+            "index": 338,
+            "metric": null
+        },
+        {
+            "index": 339,
+            "metric": null
+        },
+        {
+            "index": 340,
+            "metric": "Correct GRCT: [root[cc[そして][punct[、]]][advcl[compound[テレビ]][compound[朝日]][同様]][nsubj[縁取り][case[は]]][行わ][aux[れ]][mark[て][fixed[い]]][aux[ない]][punct[。]]]"
+        },
+        {
+            "index": 341,
+            "metric": null
+        },
+        {
+            "index": 342,
+            "metric": null
+        },
+        {
+            "index": 343,
+            "metric": null
+        },
+        {
+            "index": 344,
+            "metric": null
+        },
+        {
+            "index": 345,
+            "metric": null
+        },
+        {
+            "index": 346,
+            "metric": null
+        },
+        {
+            "index": 347,
+            "metric": null
+        },
+        {
+            "index": 348,
+            "metric": null
+        },
+        {
+            "index": 349,
+            "metric": null
+        },
+        {
+            "index": 350,
+            "metric": null
+        },
+        {
+            "index": 351,
+            "metric": null
+        },
+        {
+            "index": 352,
+            "metric": null
+        },
+        {
+            "index": 353,
+            "metric": null
+        },
+        {
+            "index": 354,
+            "metric": null
+        },
+        {
+            "index": 355,
+            "metric": "Correct GRCT: [root[advcl[nsubj[compound[海老澤]][代表][case[が]]][obl[nmod[nmod[compound[統一]][教会][case[の]]][関係][case[の]]][人][case[か]]][訊く][mark[と]]][advmod[punct[“]][いえ][punct[,]]][obl[どなた][case[か]][case[から]]][聞い][aux[た]][mark[の][fixed[です]]][mark[か]][punct[?]][punct[”]]]"
+        },
+        {
+            "index": 356,
+            "metric": null
+        },
+        {
+            "index": 357,
+            "metric": null
+        },
+        {
+            "index": 358,
+            "metric": null
+        },
+        {
+            "index": 359,
+            "metric": null
+        },
+        {
+            "index": 360,
+            "metric": null
+        },
+        {
+            "index": 361,
+            "metric": null
+        },
+        {
+            "index": 362,
+            "metric": null
+        },
+        {
+            "index": 363,
+            "metric": null
+        },
+        {
+            "index": 364,
+            "metric": null
+        },
+        {
+            "index": 365,
+            "metric": null
+        },
+        {
+            "index": 366,
+            "metric": null
+        },
+        {
+            "index": 367,
+            "metric": null
+        },
+        {
+            "index": 368,
+            "metric": null
+        },
+        {
+            "index": 369,
+            "metric": null
+        },
+        {
+            "index": 370,
+            "metric": null
+        },
+        {
+            "index": 371,
+            "metric": null
+        },
+        {
+            "index": 372,
+            "metric": null
+        },
+        {
+            "index": 373,
+            "metric": null
+        },
+        {
+            "index": 374,
+            "metric": null
+        },
+        {
+            "index": 375,
+            "metric": null
+        },
+        {
+            "index": 376,
+            "metric": null
+        },
+        {
+            "index": 377,
+            "metric": null
+        },
+        {
+            "index": 378,
+            "metric": null
+        },
+        {
+            "index": 379,
+            "metric": null
+        },
+        {
+            "index": 380,
+            "metric": null
+        },
+        {
+            "index": 381,
+            "metric": null
+        },
+        {
+            "index": 382,
+            "metric": null
+        },
+        {
+            "index": 383,
+            "metric": null
+        },
+        {
+            "index": 384,
+            "metric": null
+        },
+        {
+            "index": 385,
+            "metric": null
+        },
+        {
+            "index": 386,
+            "metric": null
+        },
+        {
+            "index": 387,
+            "metric": null
+        },
+        {
+            "index": 388,
+            "metric": null
+        },
+        {
+            "index": 389,
+            "metric": null
+        },
+        {
+            "index": 390,
+            "metric": null
+        },
+        {
+            "index": 391,
+            "metric": null
+        },
+        {
+            "index": 392,
+            "metric": null
+        },
+        {
+            "index": 393,
+            "metric": null
+        },
+        {
+            "index": 394,
+            "metric": null
+        },
+        {
+            "index": 395,
+            "metric": null
+        },
+        {
+            "index": 396,
+            "metric": null
+        },
+        {
+            "index": 397,
+            "metric": null
+        },
+        {
+            "index": 398,
+            "metric": null
+        },
+        {
+            "index": 399,
+            "metric": null
+        },
+        {
+            "index": 400,
+            "metric": null
+        },
+        {
+            "index": 401,
+            "metric": null
+        },
+        {
+            "index": 402,
+            "metric": null
+        },
+        {
+            "index": 403,
+            "metric": null
+        },
+        {
+            "index": 404,
+            "metric": null
+        },
+        {
+            "index": 405,
+            "metric": null
+        },
+        {
+            "index": 406,
+            "metric": null
+        },
+        {
+            "index": 407,
+            "metric": null
+        },
+        {
+            "index": 408,
+            "metric": null
+        },
+        {
+            "index": 409,
+            "metric": null
+        },
+        {
+            "index": 410,
+            "metric": null
+        },
+        {
+            "index": 411,
+            "metric": null
+        },
+        {
+            "index": 412,
+            "metric": "Correct GRCT: [root[obl[nmod[compound[発表]][会][case[など]][case[の]]][イベント][case[で]][case[は]][punct[、]]][nsubj[nmod[nmod[compound[生徒]][compound[さん]][たち][case[の]]][演奏][case[だけ][fixed[で]][fixed[なく]]][punct[、]]][nmod[compound[講師]][陣][case[の]]][セッション][case[も]]][advmod[かなり]][nsubj[見応え][case[が]]][あり][aux[ます]][dep[♪]]]"
+        },
+        {
+            "index": 413,
+            "metric": null
+        },
+        {
+            "index": 414,
+            "metric": null
+        },
+        {
+            "index": 415,
+            "metric": null
+        },
+        {
+            "index": 416,
+            "metric": null
+        },
+        {
+            "index": 417,
+            "metric": null
+        },
+        {
+            "index": 418,
+            "metric": null
+        },
+        {
+            "index": 419,
+            "metric": null
+        },
+        {
+            "index": 420,
+            "metric": null
+        },
+        {
+            "index": 421,
+            "metric": null
+        },
+        {
+            "index": 422,
+            "metric": null
+        },
+        {
+            "index": 423,
+            "metric": null
+        },
+        {
+            "index": 424,
+            "metric": null
+        },
+        {
+            "index": 425,
+            "metric": null
+        },
+        {
+            "index": 426,
+            "metric": null
+        },
+        {
+            "index": 427,
+            "metric": null
+        },
+        {
+            "index": 428,
+            "metric": null
+        },
+        {
+            "index": 429,
+            "metric": null
+        },
+        {
+            "index": 430,
+            "metric": null
+        },
+        {
+            "index": 431,
+            "metric": null
+        },
+        {
+            "index": 432,
+            "metric": null
+        },
+        {
+            "index": 433,
+            "metric": null
+        },
+        {
+            "index": 434,
+            "metric": null
+        },
+        {
+            "index": 435,
+            "metric": null
+        },
+        {
+            "index": 436,
+            "metric": null
+        },
+        {
+            "index": 437,
+            "metric": null
+        },
+        {
+            "index": 438,
+            "metric": null
+        },
+        {
+            "index": 439,
+            "metric": null
+        },
+        {
+            "index": 440,
+            "metric": null
+        },
+        {
+            "index": 441,
+            "metric": null
+        },
+        {
+            "index": 442,
+            "metric": null
+        },
+        {
+            "index": 443,
+            "metric": null
+        },
+        {
+            "index": 444,
+            "metric": null
+        },
+        {
+            "index": 445,
+            "metric": null
+        },
+        {
+            "index": 446,
+            "metric": null
+        },
+        {
+            "index": 447,
+            "metric": null
+        },
+        {
+            "index": 448,
+            "metric": null
+        },
+        {
+            "index": 449,
+            "metric": null
+        },
+        {
+            "index": 450,
+            "metric": null
+        },
+        {
+            "index": 451,
+            "metric": null
+        },
+        {
+            "index": 452,
+            "metric": null
+        },
+        {
+            "index": 453,
+            "metric": null
+        },
+        {
+            "index": 454,
+            "metric": null
+        },
+        {
+            "index": 455,
+            "metric": null
+        },
+        {
+            "index": 456,
+            "metric": null
+        },
+        {
+            "index": 457,
+            "metric": null
+        },
+        {
+            "index": 458,
+            "metric": null
+        },
+        {
+            "index": 459,
+            "metric": null
+        },
+        {
+            "index": 460,
+            "metric": "Correct GRCT: [root[advcl[advcl[nsubj[det[その]][カステラ][case[は]][punct[,]]][obl[表面][case[に]]][obl[nmod[punct[“]][compound[祝]][compound[3]][punct[.]][compound[16]][compound[広宣]][compound[流布]][記念][case[の]]][日][punct[”]][case[と]]][印字][aux[さ]][aux[れ]][mark[て][fixed[おり]]][punct[,]]][obj[これ][case[を]]][買う][mark[と]][punct[,]]][obl[nmod[acl[nmod[compound[創価]][学会][case[の]]][シンボル][cop[で][fixed[ある]]]][compound[3]][compound[色]][デザイン][case[の]]][紙袋][case[に]]][入れ][mark[て][fixed[くれ]]][aux[ます]][punct[。]]]"
+        },
+        {
+            "index": 461,
+            "metric": null
+        },
+        {
+            "index": 462,
+            "metric": null
+        },
+        {
+            "index": 463,
+            "metric": null
+        },
+        {
+            "index": 464,
+            "metric": null
+        },
+        {
+            "index": 465,
+            "metric": null
+        },
+        {
+            "index": 466,
+            "metric": null
+        },
+        {
+            "index": 467,
+            "metric": null
+        },
+        {
+            "index": 468,
+            "metric": null
+        },
+        {
+            "index": 469,
+            "metric": null
+        },
+        {
+            "index": 470,
+            "metric": null
+        },
+        {
+            "index": 471,
+            "metric": null
+        },
+        {
+            "index": 472,
+            "metric": null
+        },
+        {
+            "index": 473,
+            "metric": null
+        },
+        {
+            "index": 474,
+            "metric": null
+        },
+        {
+            "index": 475,
+            "metric": null
+        },
+        {
+            "index": 476,
+            "metric": null
+        },
+        {
+            "index": 477,
+            "metric": null
+        },
+        {
+            "index": 478,
+            "metric": null
+        },
+        {
+            "index": 479,
+            "metric": null
+        },
+        {
+            "index": 480,
+            "metric": null
+        },
+        {
+            "index": 481,
+            "metric": null
+        },
+        {
+            "index": 482,
+            "metric": null
+        },
+        {
+            "index": 483,
+            "metric": null
+        },
+        {
+            "index": 484,
+            "metric": null
+        },
+        {
+            "index": 485,
+            "metric": null
+        },
+        {
+            "index": 486,
+            "metric": null
+        },
+        {
+            "index": 487,
+            "metric": null
+        },
+        {
+            "index": 488,
+            "metric": null
+        },
+        {
+            "index": 489,
+            "metric": null
+        },
+        {
+            "index": 490,
+            "metric": null
+        },
+        {
+            "index": 491,
+            "metric": null
+        },
+        {
+            "index": 492,
+            "metric": null
+        },
+        {
+            "index": 493,
+            "metric": null
+        },
+        {
+            "index": 494,
+            "metric": null
+        },
+        {
+            "index": 495,
+            "metric": null
+        },
+        {
+            "index": 496,
+            "metric": null
+        },
+        {
+            "index": 497,
+            "metric": null
+        },
+        {
+            "index": 498,
+            "metric": null
+        },
+        {
+            "index": 499,
+            "metric": null
+        },
+        {
+            "index": 500,
+            "metric": null
+        },
+        {
+            "index": 501,
+            "metric": null
+        },
+        {
+            "index": 502,
+            "metric": null
+        },
+        {
+            "index": 503,
+            "metric": null
+        },
+        {
+            "index": 504,
+            "metric": null
+        },
+        {
+            "index": 505,
+            "metric": null
+        },
+        {
+            "index": 506,
+            "metric": null
+        },
+        {
+            "index": 507,
+            "metric": null
+        },
+        {
+            "index": 508,
+            "metric": null
+        },
+        {
+            "index": 509,
+            "metric": null
+        },
+        {
+            "index": 510,
+            "metric": null
+        },
+        {
+            "index": 511,
+            "metric": null
+        },
+        {
+            "index": 512,
+            "metric": null
+        },
+        {
+            "index": 513,
+            "metric": null
+        },
+        {
+            "index": 514,
+            "metric": null
+        },
+        {
+            "index": 515,
+            "metric": null
+        },
+        {
+            "index": 516,
+            "metric": null
+        },
+        {
+            "index": 517,
+            "metric": null
+        },
+        {
+            "index": 518,
+            "metric": null
+        },
+        {
+            "index": 519,
+            "metric": null
+        },
+        {
+            "index": 520,
+            "metric": null
+        },
+        {
+            "index": 521,
+            "metric": null
+        },
+        {
+            "index": 522,
+            "metric": null
+        },
+        {
+            "index": 523,
+            "metric": null
+        },
+        {
+            "index": 524,
+            "metric": null
+        },
+        {
+            "index": 525,
+            "metric": null
+        },
+        {
+            "index": 526,
+            "metric": null
+        },
+        {
+            "index": 527,
+            "metric": null
+        },
+        {
+            "index": 528,
+            "metric": null
+        },
+        {
+            "index": 529,
+            "metric": null
+        },
+        {
+            "index": 530,
+            "metric": null
+        },
+        {
+            "index": 531,
+            "metric": null
+        },
+        {
+            "index": 532,
+            "metric": null
+        },
+        {
+            "index": 533,
+            "metric": null
+        },
+        {
+            "index": 534,
+            "metric": "Correct GRCT: [root[cc[しかし]][nsubj[compound[中松]][氏][case[に][fixed[つい]][fixed[て]]][case[は]]][nsubj[compound[警察]][compound[関係]][者][case[も]]][苦笑い][punct[。]]]"
+        },
+        {
+            "index": 535,
+            "metric": null
+        },
+        {
+            "index": 536,
+            "metric": null
+        },
+        {
+            "index": 537,
+            "metric": null
+        },
+        {
+            "index": 538,
+            "metric": null
+        },
+        {
+            "index": 539,
+            "metric": null
+        },
+        {
+            "index": 540,
+            "metric": null
+        },
+        {
+            "index": 541,
+            "metric": null
+        },
+        {
+            "index": 542,
+            "metric": null
+        }
+    ]
+}
