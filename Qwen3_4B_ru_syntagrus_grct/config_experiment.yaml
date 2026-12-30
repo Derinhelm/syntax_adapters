@@ -1,24 +1,36 @@
 !!python/object:parameters.Parameters
 batch_size: 16
-config_name: /syntax_finetuning/src/configs/config_qwen4_instruct_1000_2000_bots.yaml
+config_name: /content/config_fine_tuning_languages_qwen_4B_ru.yaml
+cutoff_len: 1500
 dataset_config: !!python/object:config.DatasetConfig
-  dev_file_path: /syntax_finetuning/src/data/syntagrus/grct_ru_syntagrus-dev.json
-  train_file_path: /syntax_finetuning/src/data/syntagrus/grct_ru_syntagrus-train.json
-  treebank: syntagrus_grct
-disable_qlora: false
+  conll_test_file_path: /content/syntax_finetuning_data/conllu/UD_Russian-SynTagRus/ru_syntagrus-ud-test.conllu
+  dev_file_path: /content/syntax_finetuning_data/dataset_simple_rel/UD_Russian-SynTagRus/ru_simple_syntagrus_grct_dev.json
+  test_file_path: /content/syntax_finetuning_data/dataset_simple_rel/UD_Russian-SynTagRus/ru_simple_syntagrus_grct_test.json
+  train_file_path: /content/syntax_finetuning_data/dataset_simple_rel/UD_Russian-SynTagRus/ru_simple_syntagrus_grct_train.json
+  treebank: russian_syntagrus_grct
+  treebank_repr: grct
 epochs: 3
+eval_steps: 6300
 experiment_number: 0
 group_by_length: false
+init_lora_weights: loftq
 learning_rate: 0.0003
 lora_alpha: 16
 lora_dropout: 0.05
 lora_r: 8
-micro_batch_size: 8
+micro_batch_size: 4
 model_config: !!python/object:config.ModelConfig
   is_instruct: true
-  model_name: /models/Qwen3-4B
-  per_device_eval_batch_size: 1
-  torch_empty_cache_steps: 1
-root_output_dir_path: /adapters
-seed: 1000
-treebank: syntagrus
+  model_name: Qwen/Qwen3-4B
+  per_device_eval_batch_size: 4
+  torch_empty_cache_steps: 4
+model_parameters:
+  model_name: Qwen/Qwen3-4B
+output_experiment_path: /content/syntax_adapters/Qwen3_4B_russian_syntagrus_grct/0
+output_model_dataset_path: /content/syntax_adapters/Qwen3_4B_russian_syntagrus_grct
+root_output_dir_path: /content/syntax_adapters
+save_epoch_adapters: true
+save_steps: 100
+seed: 3000
+treebank_parameters:
+  treebank_name: russian_syntagrus_grct

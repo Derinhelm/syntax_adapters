@@ -1,0 +1,9 @@
+[
+  {
+    "epoch": 0.00022977941176470588,
+    "grad_norm": Infinity,
+    "learning_rate": 0.0,
+    "loss": 3.811,
+    "step": 1
+  }
+]
